@@ -1,6 +1,6 @@
 ## Installation of the OpenCms plugin using IntelliJ's plugin repository
 
-The OpenCms plugin for IntelliJ can be installed like any other IntelliJ plugin.
+The OpenCms plugin for IntelliJ can be installed like any other IntelliJ plugin:
 
 * Open IntelliJ's settings dialog (File > Settings)
 * Click on "Plugins" in the section "IDE Settings"
@@ -13,8 +13,9 @@ The OpenCms plugin for IntelliJ can be installed like any other IntelliJ plugin.
 
 ## Installation of the IDE Connector
 
-The OpenCms IDE Connector provides a simple JSON interface to OpenCms for IDEs like IntelliJ. It is needed if you want
-to use the OpenCms plugin's extended functionality like pulling module and resource metadata and publishing resources.
+The OpenCms IDE Connector provides a simple JSON interface to OpenCms for IDEs like IntelliJ. It is needed if you 
+want to use the OpenCms plugin's extended functionality like pulling module and resource metadata and publishing 
+resources.
 
 The IDE Connector is an OpenCms module that must be installed on your local instance. Here's how it can be done:
 
@@ -25,6 +26,6 @@ The IDE Connector is an OpenCms module that must be installed on your local inst
 * Click on "Import module with HTTP"
 * Select the module zip from your local file system
 * Click on "OK"
-* Monitor the console output, wait for „… the module has been imported“
+* Monitor the console output, wait for "… the module has been imported"
 * Click on "OK"
 * Restart your servlet container
