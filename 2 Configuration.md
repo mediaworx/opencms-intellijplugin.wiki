@@ -87,7 +87,7 @@ Use the search engine of your choice to find out more about the power of Regular
 
 The Plugin Connector is an additional OpenCms module that must be installed in your local OpenCms instance before it can
 be used. It enables additional functionality like publishing and meta data pull. For information on how to install the
-connector see "[[1 Installation]]".
+connector see "[[Installation|1 Installation]]".
 
 By checking the option "Use the Plugin Connector" all options concerning the connector are enabled and can be configured.
 
