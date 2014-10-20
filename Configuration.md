@@ -1,8 +1,13 @@
 ## Project Settings
 
-![Project Settings Screen](https://raw.githubusercontent.com/wiki/mediaworx/opencms-intellijplugin/screens/1-PluginConfiguration.png)
+The OpenCms plugin can be configured on a per project basis. That way a different plugin configuration for each
+of your OpenCms projects can be provided.
+
+![Project Settings Screen](/screens/1-PluginConfiguration.png)
 
 ### Activate Plugin for this Project
+
+By checking this option the OpenCms plugin can be activated for the current project.
 
 ### CMIS Repository
 
@@ -43,9 +48,15 @@ By checking the option "Replace UUIDs (structure, resource) and dates (created, 
 
 ## Module Settings
 
-![Module Settings Screen](https://raw.githubusercontent.com/wiki/mediaworx/opencms-intellijplugin/screens/2-ModuleConfiguration-version.png)
+Each IntelliJ module can be marked to represent an OpenCms module. Usually that's all you have to do, but you can
+override some project default settings here if needed.
+
+![Module Settings Screen](/screens/2-ModuleConfiguration-version.png)
 
 ### Is OpenCms module
+
+Check this option if the IntelliJ module represents an OpenCms module. Further options are only visible if this
+option has been checked.
 
 ### OpenCms Module Package Name
 
