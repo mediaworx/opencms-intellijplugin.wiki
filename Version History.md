@@ -26,10 +26,10 @@
 ## 1.2 and before
 
 * Integration of OpenCms menus at different locations in IntelliJ
-** Main menu
-** Project popup menu
-** Editor popup menu
-** Editor tab popup menu
+    * Main menu
+    * Project popup menu
+    * Editor popup menu
+    * Editor tab popup menu
 * Integration of an OpenCms tool window containing the plugin's console (logging all plugin actions)
 * Implemented sync to and from the OpenCms VFS (single files, selected files/folders/modules, all files/folders/modules).
 * Implemented configurable Sync Mode (PUSH, SYNC, PULL)
