@@ -3,7 +3,7 @@
 The OpenCms plugin can be configured on a per project basis. That way a different plugin configuration for each
 of your OpenCms projects can be provided.
 
-![Project Settings Screen](/screens/1-PluginConfiguration.png)
+[[/screens/1-PluginConfiguration.png]]
 
 ### Activate Plugin for this Project
 
@@ -48,10 +48,9 @@ By checking the option "Replace UUIDs (structure, resource) and dates (created, 
 
 ## Module Settings
 
-Each IntelliJ module can be marked to represent an OpenCms module. Usually that's all you have to do, but you can
-override some project default settings here if needed.
+Each IntelliJ module can be marked to represent an OpenCms module. Usually that's all you have to do, but you can override some project default settings here if needed.
 
-![Module Settings Screen](/screens/2-ModuleConfiguration-version.png)
+[[/screens/2-ModuleConfiguration-version.png]]
 
 ### Is OpenCms module
 
