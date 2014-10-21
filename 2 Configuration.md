@@ -85,7 +85,7 @@ Use the search engine of your choice to find out more about the power of Regular
 
 ### Plugin Connector
 
-The Plugin Connector is an additional component of the plugin that "talks" to the IDE Connector, an OpenCms module that must be installed in your local OpenCms instance before it can be used. The Plugin Connector enables additional functionality like publishing and meta data pull. For information on how to install the
+The plugin connector is an additional component of the plugin that "talks" to the IDE connector, an OpenCms module that must be installed in your local OpenCms instance before it can be used. The plugin connector enables additional functionality like publishing and meta data pull. For information on how to install the
 IDE connector module in OpenCms see "[[Installation of the IDE Connector|1 Installation#installation-of-the-ide-connector]]".
 
 By checking the option "Use the Plugin Connector" all options concerning the connector are enabled and can be configured.
