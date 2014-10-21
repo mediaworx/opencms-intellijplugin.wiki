@@ -62,7 +62,7 @@ OpenCms.
 * PULL - VFS is master, local resources not existing in the VFS will be deleted from the RFS, changes made to local
 files are overwritten by the corresponding files in the VFS.
 
-Here you can select the default behaviour for all you modules, but when configuring a specific module you may provide
+Here you can select the default behaviour for all your modules, but when configuring a specific module you may provide
 a sync mode that differs from the default.
 
 ### Ignored Files and Ignored Folders
@@ -85,14 +85,20 @@ Use the search engine of your choice to find out more about the power of Regular
 
 ### Plugin Connector
 
-The plugin connector is an additional component of the plugin that "talks" to the IDE connector, an OpenCms module that must be installed in your local OpenCms instance before it can be used. The plugin connector enables additional functionality like publishing and meta data pull. For information on how to install the
-IDE connector module in OpenCms see "[[Installation of the IDE Connector|1 Installation#installation-of-the-ide-connector]]".
+The plugin connector is an additional component of the plugin that "talks" to the IDE connector, an OpenCms module that 
+must be installed in your local OpenCms instance before it can be used. The plugin connector enables additional 
+functionality like publishing and meta data pull. For information on how to install the
+IDE connector module in OpenCms please refer to
+ "[[Installing the IDE Connector|2 Installation#installing-the-ide-connector]]".
 
 By checking the option "Use the Plugin Connector" all options concerning the connector are enabled and can be configured.
 
 ### Connector URL
 
-The URL of the JSP acting as the IDE Connector in OpenCms. If you have a standard local OpenCms installation you can use the default `http://localhost:8080/opencms/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`. If you are running OpenCms in your web container's root context, then use `http://localhost:8080/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`.
+The URL of the JSP acting as the IDE Connector in OpenCms. If you have a standard local OpenCms installation you can use 
+the default `http://localhost:8080/opencms/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`. 
+If you are running OpenCms in your web container's root context, then use 
+`http://localhost:8080/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`.
 
 ### Auto Publish Mode
 
@@ -104,12 +110,12 @@ The OpenCms plugin for IntelliJ offers three different auto publish modes:
 
 ### Pull Meta Data
 
-OpenCms resources can have additional meta data (e.g. properties, IDs) that is not synced along with the files because
-real file systems usually don't offer this kind of meta data. If the option "Enable Meta Data Pull" is checked, then the
-meta data will be pulled each time you sync resources (files and/or folders) to or from the VFS. All resource meta data
-is stored in the Manifest Root (see below) as separate XML files. Meta data for files is stored in files named
-`[filename].ocmsfile.xml`, meta data for folders is stored in files named `[foldername].ocmsfolder.xml`. The folder
-structure under the manifest root reflects the folder structure of the VFS.
+OpenCms resources have additional meta data (e.g. IDs and optional properties) that is not synced along with the files 
+because real file systems usually don't offer this kind of meta data. If the option "Enable Meta Data Pull" is checked, 
+then the meta data will be pulled each time you sync resources (files and/or folders) to or from the VFS. All resource 
+meta data is stored in the Manifest Root (see below) as separate XML files. Meta data for files is stored in files 
+named `[filename].ocmsfile.xml`, meta data for folders is stored in files named `[foldername].ocmsfolder.xml`. The 
+folder structure under the manifest root reflects the folder structure of the VFS.
 
 Example for a meta data file:
 
@@ -134,16 +140,16 @@ Example for a meta data file:
 
 ### Manifest Root
 
-The folder where meta data is stored (relative to the module roots). The dfault value is `src/main/manifest`.
+The folder where meta data is stored (relative to the module roots). The default value is `src/main/manifest`.
 
 ### Use Meta Variables 
 
-Meta data can be quite annoying when doing version control. Each sync of a resource results in a changed meta data file
-as well because dates have changed. If the VCS contains new files they are automatically created locally when syncing,
-resulting in different IDs for each developer. If multiple developers are working on the same modules it's very likely
-they will run in merge conflicts pretty fast. Since the dates and IDs usually aren't relevant for version control, you
-have the option to replace those values with placeholders, so conflicts are avoided. The placeholders will later
-be replaced with generated values when generating module manifests.
+Meta data can be quite annoying when your files are under version control. Each sync of a resource results in a changed 
+meta data file as well because dates have changed. If the VCS contains new files they are automatically created locally 
+when syncing, resulting in different IDs for each developer. If multiple developers are working on the same modules it's 
+very likely they will run into merge conflicts pretty fast. Since the dates and IDs usually aren't relevant for version 
+control, you have the option to replace those values with placeholders, so conflicts are avoided. The placeholders will 
+later be replaced with generated values when generating module manifests.
 
 You can enable this functionality by checking the option "Replace UUIDs (structure, resource) and dates (created,
 modified) with placeholders when pulling resource meta data".
@@ -152,8 +158,8 @@ Example for a meta data file with replaced variables:
 
 	<fileinfo>
 		<file>
-			<source>testfolder/testfile.jsp</source>
-			<destination>testfolder/testfile.jsp</destination>
+			<source>${source}</source>
+			<destination>${destination}</destination>
 			<type>plain</type>
 			<uuidstructure>${uuidstructure}</uuidstructure>
 			<uuidresource>${uuidresource}</uuidresource>
@@ -207,7 +213,7 @@ have to do here. The following options are only needed if some of your modules d
 ### Module Version
 
 The module version numbers are automatically increased by OpenCms whenever a module is edited and saved. Usually your
-local module version numbers usually are not representing a real version. By checking the option "Set specific module
-version in manifest" you can provide a specific version number that is to be set in the module manifest. You can provide
+local module version numbers are not representing real version numbers. By checking the option "Set specific module
+version in manifest" you can provide a version number that is to be set in the module manifest. You can provide
 any String here. We actually use this field to set the Maven variable `${moduleversion}` in our manifests, the real
 version numbers are then provided by a Maven pom and integrated during a Maven build process.

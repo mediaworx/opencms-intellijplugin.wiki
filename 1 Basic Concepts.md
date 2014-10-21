@@ -2,13 +2,19 @@
 
 ### Sync Modes
 
-### Export point handling
+### Auto Sync
 
-### Meta data pull
+### Auto Publish
+
+### Export point handling
 
 ### Syncing classes
 
 ## Publishing
+
+## Meta data pull
+
+### Meta variables
 
 ## Manifest generation
 
