@@ -1,70 +1,120 @@
-## Main Menu
+## Main Menu ################################################################
 
 [[/screens/3-MainMenu.png]]
 
-!!! XXX DESCRIBE KEYBOARD USAGE XXX !!!
+All functions of the OpenCms plugin for IntelliJ can be triggered through the main menu. All menu actions can be 
+controlled by keyboard shortcuts by pressing Alt+O followed by the underlined character of the action you want to 
+execute. The keyboard shortcuts are displayed in brackets after the respective command in the list below.
 
-### Syncing
+### Syncing ################################
 
-* Sync selected Modules/Folders/Files (Alt+O, S or Strg+Shift+D)
-* Sync all open Editor Tabs (Alt+O, T)
-* Sync all Modules (Alt+O, A)
-* Sync specific module (Alt+O, M, 1-n)
+* Sync selected Modules/Folders/Files (Alt+O, S or Ctrl+Shift+D): all files, folders (provided they are module resources)
+  or modules selected in the project tree on the left hand side are synced to OpenCms
+* Sync all open Editor Tabs (Alt+O, T): all files open in editor tabs are synced to OpenCms. That's particularly useful 
+  if you are working on multiple files at once, e.g. a content type XSD and the corresponding formatter.
+* Sync all Modules (Alt+O, A): Syncs all module resources of all modules to OpenCms
+* Sync specific module (Alt+O, M, 1-n): Syncs all module resources of a specific module to OpenCms
 
-### Pulling Meta Data
+### Pulling Meta Data ################################
 
-While mta data is pulled automatically during sync operations, you can chose to pull all meta data for modules on demand, e.g. after some extensive changes to resource properties were done in OpenCms. You can chose to pull the meta data for a specific module or for all modules with the following menu options:
+While meta data is pulled automatically during sync operations, you can chose to pull all meta data for modules on 
+demand, e.g. after some extensive changes to resource properties were done in OpenCms. You can chose to pull the meta 
+data for a specific module or for all modules with the following menu options:
 
-* Pull Meta Data for selected Module (Alt+O, U)
-* Pull all Meta Data (Alt+O, L)
+* Pull Meta Data for selected Modules (Alt+O, U): pulls the module and resource meta data for a specific module from 
+  OpenCms
+* Pull all Meta Data (Alt+O, L): pulls the module and resource meta data for all modules from OpenCms
 
-### Generating manifest.xml files
+### Generating manifest.xml files ################################
 
-* Generate manifest.xml for selected Modules (Alt+O, G)
-* Generate manifest.xml for all Modules (Alt+O, X)
+OpenCms uses `manifest.xml` files to store the meta data of modules and resources that can't be stored with the 
+resource files themselves. If changes have been made to meta data (either the module configuration or resource 
+properties) in OpenCms, you should pull the meta data before generating the `manifest.xml` file. `manifest.xml` files
+are stored in the manifest root folder.
 
-### Packaging OpenCms module zips
+* Generate manifest.xml for selected Modules (Alt+O, G): generates the `manifest.xml` file for the modules selected in 
+  the project tree on the left hand side. This action is only enabled if only modules are selected.
+* Generate manifest.xml for all Modules (Alt+O, X): generates the `manifest.xml` files for all modules
 
-* Package Module Zip for selected Modules (Alt+O, Z)
-* Package Module Zips for all Modules (Alt+O, I)
+### Packaging OpenCms module zips ################################
 
-### Publishing
+To deploy the modules you developed to other OpenCms instances than your local machine (e.g. staging or production 
+servers), module zips are needed that can be imported to OpenCms using the Module Management found in the OpenCms Admin 
+view. You can create these module zips either by exporting the modules using your local OpenCms instance or by using 
+the package actions of the OpenCms plugin for IntelliJ.
+Before packaging module zips the `manifest.xml` files have to be generated (see above) or refreshed if any changes were 
+made after the last generation.
 
-* Publish selected Modules/Folders/Files (Alt+O, P)
-* Publish all open Editor Tabs (Alt+O, E)
-* Publish all Modules (Alt+O, H)
-* Publish specific module (Alt+O, B, 1-n)
+* Package Module Zip for selected Modules (Alt+O, Z): packages the module zip file for for the modules selected in the 
+  project tree on the left hand side. This action is only enabled if only modules are selected.
+* Package Module Zips for all Modules (Alt+O, I): packages the module zip files for all modules
+
+### Publishing ################################
+
+The OpenCms plugin for IntelliJ can start direct publish sessions in OpenCms. That's particularly useful if you want to
+check your work not only on the offline site, but also on the online site.
+
+* Publish selected Modules/Folders/Files (Alt+O, P): a direct publish session for all files, folders (provided they are 
+  module resources) or modules selected in the project tree on the left hand side is triggered in OpenCms.
+* Publish all open Editor Tabs (Alt+O, E): a direct publish session for all files open in editor tabs are synced to 
+  OpenCms is triggered in OpenCms
+* Publish all Modules (Alt+O, H): a direct publish session for all module resources of all modules is triggered in 
+  OpenCms
+* Publish specific module (Alt+O, B, 1-n): a direct publish session for all module resources of a specific module is 
+  triggered in OpenCms
 
 
-## Context sensitive menus
+## Context menus ################################################################
 
-### Project Popup Menu
+In addition to the OpenCms menu in IntelliJ's main menu, the OpenCms plugin for IntelliJ adds some context menus. 
+Each of those offers a reduced set of actions applicable to respective context. All the actions available in context 
+menus are also available in the main menu, the context menus offer an additional access to the same functionality.
+
+
+### Project Popup Menu ################################
 
 [[/screens/6-ProjectMenu.png]]
 
-* Sync selected Modules/Folders/Files
-* Pull Meta Data for Selected Modules
-* Publish selected Modules/Folders/Files
-* Generate manifest.xml for selected Modules
-* Package Module Zip for selected Modules
+The project popup menu can be accessed by right clicking on any file, folder or module in the project tree on the left 
+hand side.
 
-### Editor Popup Menu
+* Sync selected Modules/Folders/Files: all files, folders (provided they are module resources) or modules selected in 
+  the project tree on the left hand side are synced to OpenCms
+* Pull Meta Data for selected Modules: pulls the module and resource meta data for a specific module from OpenCms
+* Publish selected Modules/Folders/Files: a direct publish session for all files, folders (provided they are module 
+  resources) or modules selected in the project tree is triggered in OpenCms
+* Generate manifest.xml for selected Modules: generates the `manifest.xml` file for the modules selected in the project 
+  tree. This action is only enabled if only modules are selected.
+* Package Module Zip for selected Modules: packages the module zip file for the modules selected in the project tree.
+  This action is only enabled if only modules are selected.
+
+
+### Editor Popup Menu ################################
 
 [[/screens/7-EditorMenu.png]]
 
-* Sync File
-* Publish File
+The editor popup menu can be accessed by right clicking in the editor.
 
-### Editor Tab Popup Manu
+* Sync File: syncs the file currently opened in the editor to OpenCms
+* Publish File: a direct publish session for the file currently opened in the editor is triggered in OpenCms
 
+
+### Editor Tab Popup Menu ################################
 
 [[/screens/8-TabMenu.png]]
 
-* Sync File
-* Sync all open Editor Tabs
-* Publish File
-* Publish all open Editor Tabs
+The editor tab popup menu can be accessed by right clicking on any of the editor tabs (usually above the editor).
 
-### Console Tool Window
+* Sync File: syncs the file that was right clicked to OpenCms
+* Sync all open Editor Tabs (Alt+O, T): all files open in editor tabs are synced to OpenCms. That's particularly useful 
+  if you are working on multiple files at once, e.g. a content type XSD and the corresponding formatter.
+* Publish File: a direct publish session for the file that was right clicked is triggered in OpenCms
+* Publish all open Editor Tabs (Alt+O, E): a direct publish session for all files open in editor tabs are synced to 
+  OpenCms is triggered in OpenCms
+
+### OpenCms Tool Window ################################
 
 [[/screens/9-OpenCmsToolWindow.png]]
+
+The OpenCms tool window displays the plugin's console that is used to log the executed actions. If an error occurs 
+during any plugin action, a corresponding message is displayed in the console using a bold red font.
