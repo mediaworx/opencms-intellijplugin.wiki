@@ -23,6 +23,7 @@ The OpenCms plugin for IntelliJ provides tools needed for OpenCms module develop
 
 _Documentation for the plugin is in the works. We plan to have it finished by the end of October 2014._
 
-[[Installation|1 Installation]]  
-[[Configuration|2 Configuration]]  
-[[Plugin Components (Menus and Tool Window)|3 Plugin Components]]  
+[[Basic Concepts|1 Basic Concepts]]  
+[[Installation|2 Installation]]  
+[[Configuration|3 Configuration]]  
+[[Plugin Components (Menus and Tool Window)|4 Plugin Components]]  

@@ -8,6 +8,12 @@ execute. The keyboard shortcuts are displayed in brackets after the respective c
 
 ### Syncing ################################
 
+When you are triggering a sync action, resources get synced from the local file system to OpenCms or vice versa 
+(depending on your Sync Mode settings). If you sync a folder, all resources contained in the folder are synced 
+recursively, if there are changes that need to be synced. For all synced resources the meta data is pulled automatically 
+(see below). If synced resources are configured as export points or contained in folders configured as export points, 
+the resources are additionally copied to the corresponding export point target in the webapp folder.
+
 * Sync selected Modules/Folders/Files (Alt+O, S or Ctrl+Shift+D): all files, folders (provided they are module resources)
   or modules selected in the project tree on the left hand side are synced to OpenCms
 * Sync all open Editor Tabs (Alt+O, T): all files open in editor tabs are synced to OpenCms. That's particularly useful 
