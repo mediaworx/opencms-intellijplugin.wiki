@@ -1,10 +1,27 @@
-OpenCms plugin for IntelliJ providing IntelliJ menu actions to sync resources to and from the OpenCms VFS, to publish resources right from your IDE (using an additional OpenCms module), to create module manifest files and to package OpenCms modules into zips.
+The OpenCms plugin for IntelliJ provides tools needed for OpenCms module development and deployment.
 
-OpenCms menu actions are provided in four different locations:
+Features:
 
-* At the main menu
-* In the project window (left)
-* In the main editor window (center)
-* In the file tabs (usually on top of the editor)
+* Integration of OpenCms menus in:
+    * the main menu
+    * the project popup menu
+    * the editor popup menu
+    * the editor tab popup menu
+* Integration of menu actions to sync files and folders between your local file system and the OpenCms VFS
+* Integration of menu actions to start OpenCms direct publish sessions for files and folders right from your IDE
+* Integration of menu actions to generate manifest.xml files for your modules
+* Integration of menu actions to package module zips that can be imported in OpenCms
+* Supports three different sync modes that can be configured for each module:
+    * PUSH: Local file system is master
+    * SYNC: Changes are synced depending on the file or resource date
+    * PULL: The OpenCms VFS is master
+* Automatic publishing of file changes (configurable)
+* Automatic pulls of resource meta data (e.g. properties) from OpenCms and stores it in the local file system
 
-Documentation for the plugin is in the works, but may take some more time to finish. 
+
+## User Guide
+
+_Documentation for the plugin is in the works. We plan to have it finished by the end of October 2014._
+
+[[Installation|1 Installation]]
+[[Configuration|2 Configuration]]
