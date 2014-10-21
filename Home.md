@@ -1,6 +1,6 @@
 The OpenCms plugin for IntelliJ provides tools needed for OpenCms module development and deployment.
 
-Features:
+## Features
 
 * Integration of OpenCms menus in:
     * the main menu
