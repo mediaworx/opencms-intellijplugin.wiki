@@ -112,31 +112,7 @@ The OpenCms plugin for IntelliJ offers three different auto publish modes:
 
 OpenCms resources have additional meta data (e.g. IDs and optional properties) that is not synced along with the files 
 because real file systems usually don't offer this kind of meta data. If the option "Enable Meta Data Pull" is checked, 
-then the meta data will be pulled each time you sync resources (files and/or folders) to or from the VFS. All resource 
-meta data is stored in the Manifest Root (see below) as separate XML files. Meta data for files is stored in files 
-named `[filename].ocmsfile.xml`, meta data for folders is stored in files named `[foldername].ocmsfolder.xml`. The 
-folder structure under the manifest root reflects the folder structure of the VFS.
-
-Example for a meta data file:
-
-	<fileinfo>
-		<file>
-			<source>${source}</source>
-			<destination>${destination}</destination>
-			<type>plain</type>
-			<uuidstructure>0e436b9f-5c5d-11e3-91b4-210cc9a3bba6</uuidstructure>
-			<uuidresource>0e436ba0-5c5d-11e3-91b4-210cc9a3bba6</uuidresource>
-			<datelastmodified>Thu, 05 Dec 2013 23:31:52 GMT</datelastmodified>
-			<userlastmodified>Admin</userlastmodified>
-			<datecreated>Tue, 03 Dec 2013 20:54:09 GMT</datecreated>
-			<usercreated>Admin</usercreated>
-			<flags>0</flags>
-			<properties/>
-			<relations/>
-			<accesscontrol/>
-		</file>
-		<siblingcount>1</siblingcount>
-	</fileinfo>
+then the meta data will be pulled each time you sync resources (files and/or folders) to or from the VFS. 
 
 ### Manifest Root
 
@@ -144,37 +120,7 @@ The folder where meta data is stored (relative to the module roots). The default
 
 ### Use Meta Variables 
 
-Meta data can be quite annoying when your files are under version control. Each sync of a resource results in a changed 
-meta data file as well because dates have changed. If the VCS contains new files they are automatically created locally 
-when syncing, resulting in different IDs for each developer. If multiple developers are working on the same modules it's 
-very likely they will run into merge conflicts pretty fast. Since the dates and IDs usually aren't relevant for version 
-control, you have the option to replace those values with placeholders, so conflicts are avoided. The placeholders will 
-later be replaced with generated values when generating module manifests.
-
-You can enable this functionality by checking the option "Replace UUIDs (structure, resource) and dates (created,
-modified) with placeholders when pulling resource meta data".
-
-Example for a meta data file with replaced variables:
-
-	<fileinfo>
-		<file>
-			<source>${source}</source>
-			<destination>${destination}</destination>
-			<type>plain</type>
-			<uuidstructure>${uuidstructure}</uuidstructure>
-			<uuidresource>${uuidresource}</uuidresource>
-			<datelastmodified>${datelastmodified}</datelastmodified>
-			<userlastmodified>Admin</userlastmodified>
-			<datecreated>${datecreated}</datecreated>
-			<usercreated>Admin</usercreated>
-			<flags>0</flags>
-			<properties/>
-			<relations/>
-			<accesscontrol/>
-		</file>
-		<siblingcount>1</siblingcount>
-	</fileinfo>
-
+If you want to use meta variables (see [[Basic Concepts |1 Basic Concepts#meta-variables]], check this option.
 
 
 ## Module Settings ################################################################

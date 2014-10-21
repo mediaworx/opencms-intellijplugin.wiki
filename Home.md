@@ -1,4 +1,6 @@
-The OpenCms plugin for IntelliJ provides tools needed for OpenCms module development and deployment.
+The OpenCms plugin for IntelliJ provides tools needed for OpenCms module development and deployment. It started out as 
+a mere syncing tool (actually the plugin originally was a sync tool for Fatwire ContentServer, now Oracle WebCenter 
+Sites) and additional features like publishing and meta data handling have been integrated throughout 2013 and 2014.
 
 ## Features
 
@@ -27,3 +29,4 @@ _Documentation for the plugin is in the works. We plan to have it finished by th
 [[Installation|2 Installation]]  
 [[Configuration|3 Configuration]]  
 [[Plugin Components (Menus and Tool Window)|4 Plugin Components]]  
+[[Usage Hints|5 Usage Hints]]  

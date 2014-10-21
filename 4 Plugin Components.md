@@ -15,9 +15,9 @@ recursively, if there are changes that need to be synced. For all synced resourc
 the resources are additionally copied to the corresponding export point target in the webapp folder.
 
 * Sync selected Modules/Folders/Files (Alt+O, S or Ctrl+Shift+D): all files, folders (provided they are module resources)
-  or modules selected in the project tree on the left hand side are synced to OpenCms
-* Sync all open Editor Tabs (Alt+O, T): all files open in editor tabs are synced to OpenCms. That's particularly useful 
-  if you are working on multiple files at once, e.g. a content type XSD and the corresponding formatter.
+  or modules selected in the project tree on the left hand side are synced with OpenCms
+* Sync all open Editor Tabs (Alt+O, T): all files open in editor tabs are synced with OpenCms. That's particularly 
+  useful if you are working on multiple files at once, e.g. a content type XSD and the corresponding formatter.
 * Sync all Modules (Alt+O, A): Syncs all module resources of all modules to OpenCms
 * Sync specific module (Alt+O, M, 1-n): Syncs all module resources of a specific module to OpenCms
 
@@ -85,7 +85,7 @@ The project popup menu can be accessed by right clicking on any file, folder or 
 hand side.
 
 * Sync selected Modules/Folders/Files: all files, folders (provided they are module resources) or modules selected in 
-  the project tree on the left hand side are synced to OpenCms
+  the project tree on the left hand side are synced with OpenCms
 * Pull Meta Data for selected Modules: pulls the module and resource meta data for a specific module from OpenCms
 * Publish selected Modules/Folders/Files: a direct publish session for all files, folders (provided they are module 
   resources) or modules selected in the project tree is triggered in OpenCms
@@ -112,7 +112,7 @@ The editor popup menu can be accessed by right clicking in the editor.
 The editor tab popup menu can be accessed by right clicking on any of the editor tabs (usually above the editor).
 
 * Sync File: syncs the file that was right clicked to OpenCms
-* Sync all open Editor Tabs (Alt+O, T): all files open in editor tabs are synced to OpenCms. That's particularly useful 
+* Sync all open Editor Tabs (Alt+O, T): all files open in editor tabs are synced with OpenCms. That's particularly useful 
   if you are working on multiple files at once, e.g. a content type XSD and the corresponding formatter.
 * Publish File: a direct publish session for the file that was right clicked is triggered in OpenCms
 * Publish all open Editor Tabs (Alt+O, E): a direct publish session for all files open in editor tabs are synced to 
