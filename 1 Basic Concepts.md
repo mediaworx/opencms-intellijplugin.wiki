@@ -21,28 +21,33 @@ When a resource is synced with OpenCms the following steps are taken by the plug
 The OpenCms plugin for IntelliJ offers three different sync modes that can be configured globally and on a per module
 basis.
 
-#### PUSH 
+**PUSH** 
 
 If the sync mode PUSH is configured, the local file system is the master. All changes done to resources in OpenCms will
 be overwritten by the files from the local file system. VFS resources not existing locally will be deleted from the VFS.
-Properties set on resources in the VFS however will be left untouched by sync actions. This setting may be right for you
-if you want a single point of reference. Whatever is in your file system is current and valid, no matter what's in the 
-VFS.
+Properties set on resources in the VFS however will be left untouched by sync actions. 
 
-#### SYNC 
+This setting may be right for you if you want a single point of reference. Whatever is in your file system is current 
+and valid, no matter what's in the VFS.
 
-If the sync mode SYNC is configured. files are synced to and from the VFS based on the modification date. The local file
+**SYNC**
+
+If the sync mode SYNC is configured, files are synced to and from the VFS based on the modification date. The local file
 system modificaton date is compared to the resources moduification date in the VFS. That way changes can be made to 
-your local files and in OpenCms. This setting might be the right one if you are used to use the OpenCms source code 
-editor and if you don't want to lose the option to still use it.
+your local files and in OpenCms. 
 
-#### PULL
+This setting might be the right one if you are used to use the OpenCms source code editor and if you don't want to 
+lose the option to still use it.
 
-If the sync mode PULL is configured, the OpenCms VFS is the master. All changes made made to local files are 
-overwritten by the corresponding files in the VFS when syncing. Local resources that don't exist in the VFS will be 
-deleted from the real file system. This setting might be useful if you want to have a content module. Since content
-almost always is edited in OpenCms, it's a good thing to be able to pull changes to the content to your local file 
-system. That way content could be integrated into a VCS as well.
+**PULL**
+
+If the sync mode PULL is configured, the OpenCms VFS is the master. All changes made to local files are overwritten by 
+the corresponding files in the VFS when syncing. Local resources that don't exist in the VFS will be deleted from the 
+real file system. 
+
+This setting might be useful if you want to have a content module. Since content almost always is edited in OpenCms, 
+it's a good thing to be able to pull changes to the content to your local file system. That way content could be 
+put under version control as well.
 
 ### Auto Sync
 
@@ -57,8 +62,8 @@ Auto Sync is also triggered if you move files from one module to another.
 
 Every OpenCms module uses module resources. If you create a new module in OpenCms, the default module resource 
 `/system/modules/[your module name]/` is automatically configured. But in some cases you must put some of your module's 
-resources somewhere else (e.g. icons for file types have to be placed in /system/workplace/resources/filetypes). That's 
-when you configure your custom module resources.
+resources somewhere else (e.g. icons for file types have to be placed in `/system/workplace/resources/filetypes`). 
+That's when you configure your custom module resources.
 
 The Opencms plugin for IntelliJ can sync module resources no matter where in the VFS they are placed. To enable this 
 functionality the module configuration is parsed and all module resources are extracted.
@@ -115,7 +120,7 @@ Example for a meta data file:
 		<siblingcount>1</siblingcount>
 	</fileinfo>
 	
-In addition to resource meta data some module meta data is pulled as well. The module meta data is stored in a file 
+In addition to resource meta data, module meta data is pulled as well. The module meta data is stored in a file 
 called `manifest_stub.xml`. Here's how such a file might look:
 
 	<export>
@@ -159,10 +164,11 @@ The manifest stub and the single resource meta data files are used during manife
 Meta data can be quite annoying when your files are under version control and multiple developers are working on the
 same modules. Each sync of a resource results in a changed meta data file as well because dates have changed. And if 
 the VCS contains new files they are automatically created in OpenCms when syncing, resulting in different IDs for each 
-developer. So it's very likely the developers will run into merge conflicts pretty fast. Since the dates and IDs 
-usually aren't relevant for version control (or for anything for that matter), you have the option to replace those 
-values with placeholders, so merge conflicts are avoided. The placeholders will later be replaced with generated 
-values when generating module manifests.
+developer. So it's very likely the developers will run into merge conflicts pretty fast. 
+
+Since the dates and IDs usually aren't relevant for version control (or for anything for that matter), you have the 
+option to replace those values with placeholders, so merge conflicts are avoided. The placeholders will later be 
+replaced with generated values when generating module manifests.
 
 You can enable this functionality by checking the option "Replace UUIDs (structure, resource) and dates (created,
 modified) with placeholders when pulling resource meta data".
@@ -193,7 +199,7 @@ Example for a meta data file with replaced variables:
 The OpenCms plugin for IntelliJ lets you generate `manifest.xml` files that can be used to package OpenCms module zips
 from within the plugin (see below) or by using Maven (or any other build tool of your choice).
 
-If Meta variables are used (see above), the placeholder variables are replaced during manifest generation.
+If meta variables are used (see above), the placeholder variables are replaced during manifest generation.
 
 ## Module packaging
 
