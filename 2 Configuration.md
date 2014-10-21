@@ -85,18 +85,14 @@ Use the search engine of your choice to find out more about the power of Regular
 
 ### Plugin Connector
 
-The Plugin Connector is an additional OpenCms module that must be installed in your local OpenCms instance before it can
-be used. It enables additional functionality like publishing and meta data pull. For information on how to install the
-connector see "[[Installation of the IDE Connector|1 Installation#installation-of-the-ide-connector]]".
+The Plugin Connector is an additional component of the plugin that "talks" to the IDE Connector, an OpenCms module that must be installed in your local OpenCms instance before it can be used. The Plugin Connector enables additional functionality like publishing and meta data pull. For information on how to install the
+IDE connector module in OpenCms see "[[Installation of the IDE Connector|1 Installation#installation-of-the-ide-connector]]".
 
 By checking the option "Use the Plugin Connector" all options concerning the connector are enabled and can be configured.
 
 ### Connector URL
 
-The URL of the Plugin Connector. If you have a standard local OpenCms installation you can use the default
-`http://localhost:8080/opencms/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`. If you are
-running OpenCms in your web container's root context, then use
-`http://localhost:8080/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`.
+The URL of the JSP acting as the IDE Connector in OpenCms. If you have a standard local OpenCms installation you can use the default `http://localhost:8080/opencms/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`. If you are running OpenCms in your web container's root context, then use `http://localhost:8080/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`.
 
 ### Auto Publish Mode
 
