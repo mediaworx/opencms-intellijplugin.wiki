@@ -197,7 +197,8 @@ Example for a meta data file with replaced variables:
 ## Manifest generation
 
 The OpenCms plugin for IntelliJ lets you generate `manifest.xml` files that can be used to package OpenCms module zips
-from within the plugin (see below) or by using Maven (or any other build tool of your choice).
+from within the plugin (see below) or by using Maven (or any other build tool of your choice). The generated 
+`manifest.xml` file is placed in the module's manifest root.
 
 If meta variables are used (see above), the placeholder variables are replaced during manifest generation.
 
@@ -205,3 +206,5 @@ If meta variables are used (see above), the placeholder variables are replaced d
 
 The OpenCms plugin for IntelliJ lets you package your finished modules into module zips that can then be imported into 
 any OpenCms instance. That way you you can easily deploy your work to multiple test and production machines.
+
+Packaged module zips are stored in the respective module root folders.
