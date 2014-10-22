@@ -23,8 +23,6 @@ Sites) and additional features like publishing and meta data handling have been 
 
 ## User Guide
 
-_Documentation for the plugin is in the works. We plan to have it finished by the end of October 2014._
-
 [[Basic Concepts|1 Basic Concepts]]  
 [[Installation|2 Installation]]  
 [[Configuration|3 Configuration]]  
