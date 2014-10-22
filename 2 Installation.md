@@ -29,3 +29,7 @@ The IDE Connector is an OpenCms module that must be installed on your local inst
 * Monitor the console output, wait for "… the module has been imported"
 * Click on "OK"
 * Restart your servlet container
+
+
+------------------------------------------------------------------------------------------------------------------------
+Next: [[Configuration|3 Configuration]]

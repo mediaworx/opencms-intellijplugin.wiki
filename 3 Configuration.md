@@ -163,3 +163,7 @@ local module version numbers are not representing real version numbers. By check
 version in manifest" you can provide a version number that is to be set in the module manifest. You can provide
 any String here. We actually use this field to set the Maven variable `${moduleversion}` in our manifests, the real
 version numbers are then provided by a Maven pom and integrated during a Maven build process.
+
+
+------------------------------------------------------------------------------------------------------------------------
+Next: [[Plugin Components (Menus and Tool Window)|4 Plugin Components]]

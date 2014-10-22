@@ -208,3 +208,7 @@ The OpenCms plugin for IntelliJ lets you package your finished modules into modu
 any OpenCms instance. That way you you can easily deploy your work to multiple test and production machines.
 
 Packaged module zips are stored in the respective module root folders.
+
+
+------------------------------------------------------------------------------------------------------------------------
+Next: [[Installation|2 Installation]]

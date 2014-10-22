@@ -124,3 +124,7 @@ The editor tab popup menu can be accessed by right clicking on any of the editor
 
 The OpenCms tool window displays the plugin's console that is used to log the executed actions. If an error occurs 
 during any plugin action, a corresponding message is displayed in the console using a bold red font.
+
+
+------------------------------------------------------------------------------------------------------------------------
+Next: [[Usage Hints|5 Usage Hints]]
