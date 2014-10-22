@@ -15,7 +15,7 @@ recursively, if there are changes that need to be synced. For all synced resourc
 the resources are additionally copied to the corresponding export point target in the webapp folder.
 
 * Sync selected Modules/Folders/Files (Alt+O, S or Ctrl+Shift+D): all files, folders (provided they are module resources)
-  or modules selected in the project tree on the left hand side are synced with OpenCms
+ and/or modules selected in the project tree on the left hand side are synced with OpenCms
 * Sync all open Editor Tabs (Alt+O, T): all files open in editor tabs are synced with OpenCms. That's particularly 
   useful if you are working on multiple files at once, e.g. a content type XSD and the corresponding formatter.
 * Sync all Modules (Alt+O, A): Syncs all module resources of all modules to OpenCms
@@ -84,8 +84,8 @@ menus are also available in the main menu, the context menus offer an additional
 The project popup menu can be accessed by right clicking on any file, folder or module in the project tree on the left 
 hand side.
 
-* Sync selected Modules/Folders/Files: all files, folders (provided they are module resources) or modules selected in 
-  the project tree on the left hand side are synced with OpenCms
+* Sync selected Modules/Folders/Files: all files, folders (provided they are module resources) and/or modules selected 
+  in the project tree on the left hand side are synced with OpenCms
 * Pull Meta Data for selected Modules: pulls the module and resource meta data for a specific module from OpenCms
 * Publish selected Modules/Folders/Files: a direct publish session for all files, folders (provided they are module 
   resources) or modules selected in the project tree is triggered in OpenCms

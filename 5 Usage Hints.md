@@ -45,7 +45,7 @@ target.
 * Switch to the tab "Sources"
 * If the classes path can be found under "Excluded paths", remove it by clicking the little "x" to the right
 
-When you are using version control you might want to exclude the content of the classes folder, since usually compiled
+If you are using version control, you might want to exclude the content of the classes folder, since usually compiled
 classes are not put into the VCS.
 
 Sometimes it happens that IntelliJ "forgets" that you want to see the classes folder (e.g. after importing or refreshing
@@ -70,6 +70,32 @@ why the auto publish mode is set to "FILECHANGE" by default, because that way a 
 that specific error is avoided. But keep in mind that this might be an issue if you turn auto publish off.
 
 
-## Limitations of the export point handling
+## Limitations of the export point handling when deleting
 
-to be written
+When multiple modules have export points pointing to the same folder on the webapp's file system then there may be some
+issues when deleting folders beneath the export point target that are used by both modules. 
+
+Let's have a look at the following scenario:
+
+* Module 1 has a folder `/system/modules/com.mycompany.module1/resources` that has an export point exporting to 
+  `/my/local/webapps/opencms/resources`
+* Module 2 has a folder `/system/modules/com.mycompany.module2/resources` that has an export point that is also 
+  exporting to `/my/local/webapps/opencms/resources`
+  
+If both modules have a subfolder `javascript` beneath the `resources` folder, then the files of both modules will be 
+deleted from `/my/local/webapps/opencms/resources` if the `javascript` folder is deleted in one of the modules. It's a 
+rare case, but you should keep in mind that this might be an issue.
+
+Less rare is the case that you have multiple modules that contain a classes folder that's exported to 
+`WEB-INF/classes`. To avoid unwanted deletion of classes because of export point handling, everything beneath 
+`WEB-INF/classes` is left untouched during export point deletion. That might lead to some obsolete class files 
+scattered across your `classes` folder. If that happens, you can clean your classes folder by hand (but never delete
+the path `WEB-INF/classes/com/mediaworx/opencms/ideconnector` because that's where the IDE connector is stored) and
+then rebuild and resync all your modules containing classes.
+
+We already have a solution for improved export point handling in mind, but there is no time frame as to when it will be
+implemented.
+
+
+
+
