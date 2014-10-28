@@ -10,11 +10,11 @@ analyzed and the configured sync mode (see below) is considered.
 
 When a resource is synced with OpenCms the following steps are taken by the plugin:
 
-* The file is transferred either from the local file system to OpenCms or vice versa using the OpenCms CMIS interface
-* Export points are handled (see below) if applicable
-* If meta data pull (see below) is enabled, the resource meta data is pulled from OpenCms and stored in the local file
-  system.
-* If auto publish (see below) is enabled, a direct publish session containing the resource is triggered in OpenCms
+* the file is transferred either from the local file system to OpenCms or vice versa using the OpenCms CMIS interface
+* export points are handled (see below) if applicable
+* if meta data pull (see below) is enabled, the resource meta data is pulled from OpenCms and stored in the local file
+  system
+* if auto publish (see below) is enabled, a direct publish session containing the resource is triggered in OpenCms
 
 ### Sync Modes
 
