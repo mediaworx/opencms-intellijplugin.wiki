@@ -33,7 +33,7 @@ and valid, no matter what's in the VFS.
 **SYNC**
 
 If the sync mode SYNC is configured, files are synced to and from the VFS based on the modification date. The local file
-system modificaton date is compared to the resources moduification date in the VFS. That way changes can be made to 
+system modificaton date is compared to the resources modification date in the VFS. That way changes can be made to 
 your local files and in OpenCms. 
 
 This setting might be the right one if you are used to use the OpenCms source code editor and if you don't want to 
