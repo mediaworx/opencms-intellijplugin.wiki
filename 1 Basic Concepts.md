@@ -36,7 +36,7 @@ If the sync mode SYNC is configured, files are synced to and from the VFS based 
 system modificaton date is compared to the resources modification date in the VFS. That way changes can be made to 
 your local files and in OpenCms. 
 
-This setting might be the right one if you are used to use the OpenCms source code editor and if you don't want to 
+This setting might be the right one if you are used to using the OpenCms source code editor and if you don't want to 
 lose the option to still use it.
 
 **PULL**
@@ -71,7 +71,7 @@ functionality the module configuration is parsed and all module resources are ex
 ### Export point handling
 
 Export points are a feature of OpenCms. They can be used to export specific VFS resources (files or folders) to the 
-webapp's real file system. Usually export points are written during publish, but the OpenCms module handles export 
+webapp's real file system. Usually export points are written during publishing, but the OpenCms module handles export 
 points differently. As soon as a resource is synced that represents an export point or is contained in a folder that is
 an export point, the resource is copied to the export point target. That way it's not necessary to publish for the files
 to be refreshed in the webapp's filesystem.

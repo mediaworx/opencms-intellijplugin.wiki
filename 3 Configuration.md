@@ -120,7 +120,7 @@ The folder where meta data is stored (relative to the module roots). The default
 
 ### Use Meta Variables 
 
-If you want to use meta variables (see [[Basic Concepts |1 Basic Concepts#meta-variables]], check this option.
+If you want to use meta variables (see [[Basic Concepts |1 Basic Concepts#meta-variables]]), check this option.
 
 
 ## Module Settings ################################################################

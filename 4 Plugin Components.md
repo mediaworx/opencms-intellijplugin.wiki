@@ -23,8 +23,8 @@ the resources are additionally copied to the corresponding export point target i
 
 ### Pulling Meta Data ################################
 
-While meta data is pulled automatically during sync operations, you can chose to pull all meta data for modules on 
-demand, e.g. after some extensive changes to resource properties were done in OpenCms. You can chose to pull the meta 
+While meta data is pulled automatically during sync operations, you can choose to pull all meta data for modules on 
+demand, e.g. after some extensive changes to resource properties were done in OpenCms. You can choose to pull the meta 
 data for a specific module or for all modules with the following menu options:
 
 * Pull Meta Data for selected Modules (Alt+O, U): pulls the module and resource meta data for a specific module from 
@@ -45,9 +45,9 @@ are stored in the manifest root folder.
 ### Packaging OpenCms module zips ################################
 
 To deploy the modules you developed to other OpenCms instances than your local machine (e.g. staging or production 
-servers), module zips are needed that can be imported to OpenCms using the Module Management found in the OpenCms Admin 
-view. You can create these module zips either by exporting the modules using your local OpenCms instance or by using 
-the package actions of the OpenCms plugin for IntelliJ.
+servers), module zips are needed that can be imported into OpenCms using the Module Management found in the OpenCms 
+Admin view. You can create these module zips either by exporting the modules using your local OpenCms instance or by 
+using the package actions of the OpenCms plugin for IntelliJ.
 Before packaging module zips the `manifest.xml` files have to be generated (see above) or refreshed if any changes were 
 made after the last generation.
 
