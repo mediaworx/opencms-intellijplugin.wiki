@@ -97,5 +97,14 @@ We already have a solution for improved export point handling in mind, but there
 implemented.
 
 
+## Working with remote OpenCms servers
+
+The OpenCms plugin for IntelliJ is intended to work with a local OpenCms instance. But it may as well be used with a
+remote OpenCms instance as sync target, as long as you mount the webapp's file system to your local machine
+(with read and write access). That way the plugin can parse the OpenCms configuration files and handle export points as
+if OpenCms would be running locally.
+
+Keep in mind that this may be noticeably slower than working on your local machine.
+
 
 
