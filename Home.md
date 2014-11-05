@@ -19,6 +19,7 @@ Sites) and additional features like publishing and meta data handling have been 
     * PULL: The OpenCms VFS is master
 * Automatic publishing of file changes (configurable)
 * Automatic pulls of resource meta data (e.g. properties) from OpenCms and stores it in the local file system
+* Since the OpenCms CMIS interface is used, only OpenCms 8.5 and above are supported
 
 
 ## User Guide
