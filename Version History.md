@@ -5,6 +5,8 @@
 * Fixed missing file separator issue when pulling modules from OpenCms for the first time
   ([[GitHub issue #2|https://github.com/mediaworx/opencms-intellijplugin/issues/2]])
 * Minor improvement in configuration handling
+* Integrated an updated version of the 
+  [[manifest generator|https://github.com/mediaworx/opencms-manifestgenerator]] (1.5)
 
 ## 1.5 (October 2014, first public version)
 
