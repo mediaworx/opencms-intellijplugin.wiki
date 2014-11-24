@@ -1,3 +1,11 @@
+## 1.6 (24 November 2014, bug fix release)
+
+* Avoid NullPointerException when the plugin's configuration is initialized for the first time
+  ([[GitHub issue #1|https://github.com/mediaworx/opencms-intellijplugin/issues/1]])
+* Fixed missing file separator issue when pulling modules from OpenCms for the first time
+  ([[GitHub issue #2|https://github.com/mediaworx/opencms-intellijplugin/issues/2]])
+* Minor improvement in configuration handling
+
 ## 1.5 (October 2014, first public version)
 
 * Module names are now generated using a naming scheme, so they don't have to be provided manually for each module any
@@ -5,7 +13,7 @@
 * Minor UI tweaks
 * Documentation on GitHub
 
-## 1.4 (02. September 2014)
+## 1.4 (02 September 2014)
 
 * Restored IntelliJ 11 compatibility
 * Monitoring the OpenCms module configuration and refresh the plugin after changes so that reloading the project no longer is necessary
@@ -17,11 +25,10 @@
 * Workaround: Don't delete the IDE Connector when deleting folder resources from export points
 * Bugfix: Only publish automatically after file change events if the user did not click "Cancel"
 
-## 1.3 (15. July 22014)
+## 1.3 (15 July 22014)
 
 * Use placeholders in mate XML files to avoid VCS conflicts
 * Improved Exception handling
-
 
 ## 1.2 and before
 
