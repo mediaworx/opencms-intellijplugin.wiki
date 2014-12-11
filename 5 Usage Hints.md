@@ -116,7 +116,7 @@ a charm, but you should make a backup before trying this.
 ### Configuration
 
 Stop Tomcat (or whatever container you are using). Edit the file `[your webapp root]\WEB-INF\config\system.xml`, locate
-the `passwordhandler` node and comment out scrypt related tags and add the MD5 digest-type. That's how your 
+the `passwordhandler` node, comment out scrypt related tags and add the MD5 digest-type. That's how your 
 `passwordhandler` node should look like afterwards: 
 
     <passwordhandler class="org.opencms.security.CmsDefaultPasswordHandler">
@@ -127,21 +127,24 @@ the `passwordhandler` node and comment out scrypt related tags and add the MD5 d
       <!--param name="scrypt.settings">16384,8,1</param-->
     </passwordhandler>
 
+If you copy and paste this, please check the encoding you use in advance. Make sure you don't accidentally change the 
+encoding by pasting the whole `passwordhandler` node.
+
 ### Database update
 
-After switching the digest-type to MD5 you have to set your passwords to an MD5 encrypted version.
+After switching the digest-type to MD5 you have to reset your passwords to an MD5 encrypted version.
 Execute the following SQL commands in your OpenCms database to set the default passwords for the default users:
 
   UPDATE cms_users SET user_password = 'ISMvKXpXpadDiUoOSoAfww==' WHERE user_name='Admin';
   UPDATE cms_users SET user_password = '1B2M2Y8AsgTpgAmY7PhCfg==' WHERE user_name='Guest';
   UPDATE cms_users SET user_password = 'sK7r8wsJJNi2WnEyo1YABA==' WHERE user_name='Export';
   
-Just to be on the safe side you should backup the existing user data just in case something goes wrong and you want to 
-get back to scrypt.
+And again the important hint: you should at least backup the existing user data just in case something goes wrong and 
+you want to get back to scrypt.
 
 ### Test
 
-After you've updated the database and committed the changes, restart your servlet container and now you should be able
+After you've updated the database and committed the changes, restart your servlet container. Now you should be able
 to login with the well known default administrator credentials (Admin / admin). Don't forget to change the password!
 
 ## Working with remote OpenCms servers
