@@ -99,7 +99,7 @@ implemented.
 ## Boosting the performance with OpenCms 9.5
 
 OpenCms introduced a new password encryption method (scrypt) that is deliberately slow to make it harder for brute-force 
-attacks to succeed. While security wise this is a good thing for public servers, it cripples CMIS performance on 
+attacks to succeed. While security-wise this is a good thing for public servers, it cripples CMIS performance on 
 development machines. Since CMIS is stateless, the user credentials are transmitted and processed for every resource 
 that is synced by the OpenCms plugin for IntelliJ. So syncing a large set of resources is much slower with OpenCms 9.5 
 than it was with OpenCms 9 and before.
