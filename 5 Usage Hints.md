@@ -135,9 +135,9 @@ encoding by pasting the whole `passwordhandler` node.
 After switching the digest-type to MD5 you have to reset your passwords to an MD5 encrypted version.
 Execute the following SQL commands in your OpenCms database to set the default passwords for the default users:
 
-  UPDATE cms_users SET user_password = 'ISMvKXpXpadDiUoOSoAfww==' WHERE user_name='Admin';
-  UPDATE cms_users SET user_password = '1B2M2Y8AsgTpgAmY7PhCfg==' WHERE user_name='Guest';
-  UPDATE cms_users SET user_password = 'sK7r8wsJJNi2WnEyo1YABA==' WHERE user_name='Export';
+    UPDATE cms_users SET user_password = 'ISMvKXpXpadDiUoOSoAfww==' WHERE user_name='Admin';
+    UPDATE cms_users SET user_password = '1B2M2Y8AsgTpgAmY7PhCfg==' WHERE user_name='Guest';
+    UPDATE cms_users SET user_password = 'sK7r8wsJJNi2WnEyo1YABA==' WHERE user_name='Export';
   
 And again the important hint: you should at least backup the existing user data just in case something goes wrong and 
 you want to get back to scrypt.
