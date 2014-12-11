@@ -96,6 +96,53 @@ then rebuild and resync all your modules containing classes.
 We already have a solution for improved export point handling in mind, but there is no time frame as to when it will be
 implemented.
 
+## Boosting the performance with OpenCms 9.5
+
+OpenCms introduced a new password encryption method (scrypt) that is deliberately slow to make it harder for brute-force 
+attacks to succeed. While security wise this is a good thing for public servers, it cripples CMIS performance on 
+development machines. Since CMIS is stateless, the user credentials are transmitted and processed for every resource 
+that is synced by the OpenCms plugin for IntelliJ. So syncing a large set of resources is much slower with OpenCms 9.5 
+than it was with OpenCms 9 and before.
+
+Fortunately it's possible to configure your local environment to use the old encryption method MD5 (we don't mind being
+less secure on local development machines that aren't accessible publicly anyway). But by doing so all existing 
+passwords lose their validity, because they are stored in scrypt format in the database, so you can't login afterwards. 
+To get the users up and running again, you have to update the password fields in the database. 
+
+Here's a step by step guide to configure an existing OpenCms 9.5 to use MD5 instead of scrypt for password encryption.
+We don't guarantee that this will work in every scenario. I've tested it using Tomcat and PostgreSQL and it worked like
+a charm, but you should make a backup before trying this.
+
+### Configuration
+
+Stop Tomcat (or whatever container you are using). Edit the file `[your webapp root]\WEB-INF\config\system.xml`, locate
+the `&lt;passwordhandler&gt;` node and comment out scrypt related tags and add the MD5 digest-type. That's how your 
+`&lt;passwordhandler&gt;` node should look like afterwards: 
+
+    <passwordhandler class="org.opencms.security.CmsDefaultPasswordHandler">
+      <encoding>UTF-8</encoding>
+      <!--digest-type>scrypt</digest-type-->
+      <digest-type>MD5</digest-type>
+      <param name="compatibility.convert.digestencoding">false</param>
+      <!--param name="scrypt.settings">16384,8,1</param-->
+    </passwordhandler>
+
+### Database update
+
+After switching the digest-type to MD5 you have to set your passwords to an MD5 encrypted version.
+Execute the following SQL commands in your OpenCms database to set the default passwords for the default users:
+
+  UPDATE cms_users SET user_password = 'ISMvKXpXpadDiUoOSoAfww==' WHERE user_name='Admin';
+  UPDATE cms_users SET user_password = '1B2M2Y8AsgTpgAmY7PhCfg==' WHERE user_name='Guest';
+  UPDATE cms_users SET user_password = 'sK7r8wsJJNi2WnEyo1YABA==' WHERE user_name='Export';
+  
+Just to be on the safe side you should backup the existing user data just in case something goes wrong and you want to 
+get back to scrypt.
+
+### Test
+
+After you've updated the database and committed the changes, restart your servlet container and now you should be able
+to login with the well known default administrator credentials (Admin / admin). Don't forget to change the password!
 
 ## Working with remote OpenCms servers
 
@@ -105,6 +152,3 @@ remote OpenCms instance as sync target, as long as you mount the webapp's file s
 if OpenCms would be running locally.
 
 Keep in mind that this may be noticeably slower than working on your local machine.
-
-
-
