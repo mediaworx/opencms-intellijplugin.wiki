@@ -2,9 +2,9 @@
 
 The OpenCms plugin for IntelliJ can be installed like any other IntelliJ plugin:
 
-* Open IntelliJ's settings dialog (File > Settings)
-* Click on "Plugins" in the section "IDE Settings"
-* Click on "Browse Repositories" (lower right)
+* Open IntelliJ's Plugin settings dialog (either File > Settings > IDE Settings > Plugins if a project is open, or 
+  Configure > Plugins from the Welcome screen)
+* Click on "Browse Repositories"
 * Locate "OpenCms" (you can filter the list by using the search bar in the dialog's top right corner)
 * Right click on "OpenCms" and chose "Download and Install"
 * Close the repository dialog
