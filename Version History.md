@@ -1,3 +1,7 @@
+## 1.6.1 (6 November 2015, bug fix release)
+
+* Fixed IntelliJ 15 incompatibility (thanks to Hauke Hans, who did the fixing)
+
 ## 1.6 (24 November 2014, bug fix release)
 
 * Avoid NullPointerException when the plugin's configuration is initialized for the first time
