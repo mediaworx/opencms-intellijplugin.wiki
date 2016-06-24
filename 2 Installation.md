@@ -19,7 +19,7 @@ resources and importing modules.
 
 The IDE Connector is an OpenCms module that must be installed on your local instance. Here's how it can be done:
 
-* Download the IDE connector module [[com.mediaworx.opencms.ideconnector_x.x.zip|https://github.com/mediaworx/opencms-ideconnector/raw/master/com.mediaworx.opencms.ideconnector_1.9.zip]] to your local hard drive
+* Download the IDE connector module [[com.mediaworx.opencms.ideconnector_x.x.zip|https://github.com/mediaworx/opencms-ideconnector/raw/master/service/com.mediaworx.opencms.ideconnector_1.9.zip]] to your local hard drive
 * Login to OpenCms with admin rights
 * Switch to the administration view
 * Click on "Module Management"
