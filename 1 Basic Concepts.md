@@ -54,7 +54,7 @@ version control as well.
 Auto sync is triggered whenever a local module resource is renamed, moved or deleted. The user is asked if the file 
 change should be reflected in the VFS.
 
-[[/screens/AutoSyncDialog.png]]
+[[https://raw.githubusercontent.com/wiki/mediaworx/opencms-intellijplugin/screens/AutoSyncDialog.png]]
 
 Auto Sync is also triggered if you move files from one module to another.
 
