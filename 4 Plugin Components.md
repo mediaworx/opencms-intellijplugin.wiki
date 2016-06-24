@@ -3,8 +3,11 @@
 [[/screens/3-MainMenu.png]]
 
 All functions of the OpenCms plugin for IntelliJ can be triggered through the main menu. All menu actions can be 
-controlled by keyboard shortcuts by pressing Alt+O followed by the underlined character of the action you want to 
-execute. The keyboard shortcuts are displayed in brackets after the respective command in the list below.
+controlled by keyboard shortcuts (on Windows) by pressing Alt+O followed by the underlined character of the action you
+want to execute. The keyboard shortcuts are displayed in brackets after the respective command in the list below.
+On a Mac, keyboard shortcuts are available too. You can activate to the OpenCms menu by pressing Ctrl+F2, followed by
+"O". You can open the menu by pressing Enter or the Down key. Unfortunately on a Mac the keyboard shortcut characters
+are unusable, so you have to use your arrow keys to select the action you want to execute.
 
 ### Syncing ################################
 
@@ -55,6 +58,15 @@ made after the last generation.
   project tree on the left hand side. This action is only enabled if only modules are selected.
 * Package Module Zips for all Modules (Alt+O, I): packages the module zip files for all modules
 
+### Importing modules ################################
+
+After you've packaged your module you can import it to your local OpenCms instance right away without leaving IntelliJ.
+
+* Import selected Modules (Alt+O, I): imports the module zip file for for the modules selected in the
+  project tree on the left hand side. This action is only enabled if only modules are selected.
+* Import all Modules (Alt+O, R): imports all modules
+* Import specific module (Alt+O, T, 1-n): imports the selected module
+
 ### Publishing ################################
 
 The OpenCms plugin for IntelliJ can start direct publish sessions in OpenCms. That's particularly useful if you want to
@@ -93,6 +105,8 @@ hand side.
   tree. This action is only enabled if only modules are selected.
 * Package Module Zip for selected Modules: packages the module zip file for the modules selected in the project tree.
   This action is only enabled if only modules are selected.
+* Import selected modules: imports the selected module(s) to the local OpenCms instance. The modules have to be packaged
+  before.
 
 
 ### Editor Popup Menu ################################

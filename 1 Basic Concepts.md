@@ -46,8 +46,8 @@ the corresponding files in the VFS when syncing. Local resources that don't exis
 real file system. 
 
 This setting might be useful if you want to have a content module. Since content almost always is edited in OpenCms, 
-it's a good thing to be able to pull changes to the content to your local file system. That way content could be 
-put under version control as well.
+it's a good thing to be able to pull content changes to your local file system. That way content could be put under
+version control as well.
 
 ### Auto Sync
 
@@ -56,7 +56,7 @@ change should be reflected in the VFS.
 
 [[/screens/AutoSyncDialog.png]]
 
-Auto Sync is also triggered if you move files from one module to another. 
+Auto Sync is also triggered if you move files from one module to another.
 
 ### Module resource handling
 
@@ -91,8 +91,8 @@ the auto publish mode "ALL" in your project's configuration.
 ## Meta data pull
 
 The OpenCms VFS keeps some meta data on resources that can't be adequately represented in the real file system (e.g. 
-resource IDs, resource properties). That's why the OpenCms plugin for IntelliJ keeps an extra folder structure to store
-the meta data that is being pulled during sync actions. 
+resource IDs, resource properties, access rights). That's why the OpenCms plugin for IntelliJ keeps an extra folder
+structure to store the meta data that is being pulled during sync actions.
  
 All resource meta data is stored in the Manifest Root (see 
 [[Configuration - Manifest Root|3 Configuration#manifest-root]]) as separate XML files. Meta data for files is stored 
@@ -162,26 +162,29 @@ The manifest stub and the single resource meta data files are used during manife
 ### Meta variables
 
 Meta data can be quite annoying when your files are under version control and multiple developers are working on the
-same modules. Each sync of a resource results in a changed meta data file as well because dates have changed. And if 
-the VCS contains new files they are automatically created in OpenCms when syncing, resulting in different IDs for each 
-developer. So it's very likely the developers will run into merge conflicts pretty fast. 
+same modules. Each sync of a resource results in a changed meta data file as well because dates have changed. And if
+new files are pulled from version control and are synced to OpenCms, new UUIDs are generated for that file, which
+might lead to merge conflicts as well (but those can be avoided, see below).
 
-Since the dates and IDs usually aren't relevant for version control (or for anything for that matter), you have the 
+#### Dates
+
+Since exact dates usually aren't relevant for version control (or for anything for that matter), you have the
 option to replace those values with placeholders, so merge conflicts are avoided. The placeholders will later be 
-replaced with generated values when generating module manifests.
+replaced with the last file change date of the corresponding file in your local VFS folder when generating module
+manifests.
 
-You can enable this functionality by checking the option "Replace UUIDs (structure, resource) and dates (created,
-modified) with placeholders when pulling resource meta data".
+You can enable this functionality by checking the option "Replace dates (created, modified) with placeholders when
+pulling meta data".
 
-Example for a meta data file with replaced variables:
+Example for a meta data file with replaced dates:
 
 	<fileinfo>
 		<file>
 			<source>${source}</source>
 			<destination>${destination}</destination>
 			<type>plain</type>
-			<uuidstructure>${uuidstructure}</uuidstructure>
-			<uuidresource>${uuidresource}</uuidresource>
+			<uuidstructure>e8a52f87-dba3-11e5-8691-b8e85636374a</uuidstructure>
+			<uuidresource>e8a52f88-dba3-11e5-8691-b8e85636374a</uuidresource>
 			<datelastmodified>${datelastmodified}</datelastmodified>
 			<userlastmodified>Admin</userlastmodified>
 			<datecreated>${datecreated}</datecreated>
@@ -193,6 +196,19 @@ Example for a meta data file with replaced variables:
 		</file>
 		<siblingcount>1</siblingcount>
 	</fileinfo>
+
+#### UUIDs
+
+In an earlier version of the OpenCms Plugin for IntelliJ (until 1.7) replacing meta variables always meant replacing
+dates and UUIDs at the same time. But working on real life projects we realized that generating new UUIDs with each
+deployment is a bad idea. Even if OpenCms most of the time references resources by their VFS path (or at least is able
+to find the right resource as long as the VFS path is right), sometimes resources are referenced by their UUID alone.
+And if that UUID changes, OpenCms won't find that referenced resource and won't work as expected any longer.
+
+With version 1.7 the option to replace UUIDs and dates was split into two options and we strongly recommend **not** to
+use the option "Replace UUIDs (structure, resource) with placeholders when pulling meta data". It might be removed in
+a future version of the plugin. If you want to avoid merge conflicts because of changed UUIDs, see our
+[[Usage Hints|5 Usage Hints#avoiding-meta-data-merge-conflicts]].
 
 ## Manifest generation
 
@@ -206,8 +222,18 @@ If meta variables are used (see above), the placeholder variables are replaced d
 
 The OpenCms plugin for IntelliJ lets you package your finished modules into module zips that can then be imported into 
 any OpenCms instance. That way you you can easily deploy your work to multiple test and production machines.
+Make sure you generate the manifest before packaging a module (see above).
 
-Packaged module zips are stored in the respective module root folders.
+Packaged module zips are stored in the module's target folders as configured in the plugin configuration, see
+[[Configuration - Module Zip Target Folder|3 Configuration#module-zip-target-folder]].
+
+## Module import
+
+With version 1.9 of the plugin new actions to import modules in OpenCms right from IntelliJ were added. You can either
+select the modules to import from the OpenCms menu in the main menu, or you can select and right click modules in the
+project tree to trigger an import. Only packaged modules in the module target folder will be imported, so make sure you
+generate the manifest and package the module before importing (see above).
+
 
 
 ------------------------------------------------------------------------------------------------------------------------

@@ -83,11 +83,16 @@ You can use the full Regular Expression syntax, e.g.:
 
 Use the search engine of your choice to find out more about the power of Regular Expressions.
 
+### Module Zip Target Folder
+
+The folder where packaged Module Zips will be stored (relative to the module's root folder) and from which modules will
+be imported. Defaults to "target".
+
 ### Plugin Connector
 
 The plugin connector is an additional component of the plugin that "talks" to the IDE connector, an OpenCms module that 
 must be installed in your local OpenCms instance before it can be used. The plugin connector enables additional 
-functionality like publishing and meta data pull. For information on how to install the
+functionality like publishing, meta data pull and module import. For information on how to install the
 IDE connector module in OpenCms please refer to
  "[[Installing the IDE Connector|2 Installation#installing-the-ide-connector]]".
 
@@ -95,10 +100,31 @@ By checking the option "Use the Plugin Connector" all options concerning the con
 
 ### Connector URL
 
-The URL of the JSP acting as the IDE Connector in OpenCms. If you have a standard local OpenCms installation you can use 
+The URL of the JSP acting as the IDE connector in OpenCms. If you have a standard local OpenCms installation you can use
 the default `http://localhost:8080/opencms/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`. 
 If you are running OpenCms in your web container's root context, then use 
 `http://localhost:8080/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`.
+
+The Connector JSP is the old method of communicating with OpenCms, it is now augmented and will later be replaced by
+the new Connector Service (see below).
+
+### Connector Service
+
+The connector service is handled by a Servlet that is the successor of the old JSP connector. Right now it adds
+additional functionality (importing modules), so both the JSP and Servlet connectors are used by the plugin, but we'll
+move functionality from the JSP to the Servlet over time and once that's finished, the JSP connector will be retired and
+removed.
+If you want to be able to import modules from IntelliJ, activate the option "Use the Plugin Connectore Service ...".
+This will only work, if you have the IDE connector module 1.9 () or above installed in your local OpenCms
+
+### Service Url
+
+TO BE WRITTEN
+The URL of the Servlet acting as the IDE Connector Service in OpenCms. If you have a standard local OpenCms installation
+you can use the default
+`http://localhost:8080/opencms/ideConnector`.
+If you are running OpenCms in your web container's root context, then use
+`http://localhost:8080/ideConnector`.
 
 ### Auto Publish Mode
 
@@ -120,7 +146,20 @@ The folder where meta data is stored (relative to the module roots). The default
 
 ### Use Meta Variables 
 
-If you want to use meta variables (see [[Basic Concepts |1 Basic Concepts#meta-variables]]), check this option.
+In earlier versions of the OpenCms Plugin for IntellJ there was only one option for using meta variables, but we ran
+into trouble with changing UUIDs (see [[Basic Concepts |1 Basic Concepts#meta-variables]]), so we split the option
+into two separate options for dates and UUIDs.
+
+#### Replace Dates
+
+Check this option, if you want dates to be replaced with placeholders in meta data files. If you are working in a team
+and are using version control, we recommend to activate this option.
+
+#### Replace UUIDs
+
+If this option is checked, UUIDs are replaced by placeholders in meta data files. We found this to be the cause of
+some trouble (OpenCms couldn't find referenced resources, because UUIDs were changed), so we deprecated that option and
+recommend not to activate it. The option will be removed in a future release of the plugin.
 
 
 ## Module Settings ################################################################
@@ -149,6 +188,12 @@ have to do here. The following options are only needed if some of your modules d
 * Use project default path (preselected): Use the default path provided as "Default Local VFS Root" in the project
   settings
 * Use module specific path: If you select this option you can provide a differing path
+
+### Export/Import Site Root
+
+Usually OpenCms modules are exported from and imported to the VFS root, that's done if you leave the default setting "/"
+unchanged. But sometimes you may want to use a different VFS path as export or import root, e.g. if you create a module
+with a site's content. If that's the case, you can configure the module's site root here, e.g. "/sites/default".
 
 ### Sync Mode
 

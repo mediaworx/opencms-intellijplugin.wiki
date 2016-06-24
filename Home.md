@@ -13,6 +13,7 @@ Sites) and additional features like publishing and meta data handling have been 
 * Integration of menu actions to start OpenCms direct publish sessions for files and folders right from your IDE
 * Integration of menu actions to generate manifest.xml files for your modules
 * Integration of menu actions to package module zips that can be imported into OpenCms
+* Integration of menu actions to import module zips to the local OpenCms instance
 * Supports three different sync modes that can be configured for each module:
     * PUSH: Local file system is master
     * SYNC: Changes are synced depending on the file or resource date

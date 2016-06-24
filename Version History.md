@@ -1,3 +1,31 @@
+## 1.9 (24 June 2015)
+
+* Modules can now be imported/exported to/from a different SiteRoot than "/" (as requested, see
+  [[GitHub issue #5|https://github.com/mediaworx/opencms-intellijplugin/issues/5]])
+* Fixed a nagging bug that led to IntelliJ crashing or becoming unresponsive if the OpenCms menu was clicked during
+  IntelliJ's file indexing
+* Improved manifest generation uses the "real" file date instead of the meta file date as modification date
+* Bugfixes
+* To use this version of the plugin, please install the IDE connector 1.9 in your local OpenCms instance (see
+  [[Installing the IDE connector|https://github.com/mediaworx/opencms-intellijplugin/wiki/2-Installation#installing-the-ide-connector]])
+
+## 1.8 (6 November 2015, not public)
+
+* Independent configuration of meta variable replacements for dates and UUIDs (as requested, see
+[[GitHub issue #4|https://github.com/mediaworx/opencms-intellijplugin/issues/4]])
+* Bugfixes
+
+## 1.7 (21 July 2015, not public)
+
+* Major rewrite of the File analysis before Sync, moved away from the IntelliJ virtual file system to the "real" file
+  system. This is a first step in making the basis of the Plugin less dependent on IntelliJ with the final goal to
+  have services in OpenCms and an independent client that could be used in any IDE.
+* New "Import module" actions allowing to import one, some or all modules into OpenCms right from your IDE. Yet another
+  step on our way to have a service / client architecture for the Plugin, since this functionality already does not
+  depend on IntelliJ.
+* Tweaked the main configuration UI for Mac/Linux
+* Some bugfixes
+
 ## 1.6.1 (6 November 2015, bug fix release)
 
 * Fixed IntelliJ 15 incompatibility (thanks to Hauke Hans, who did the fixing)
