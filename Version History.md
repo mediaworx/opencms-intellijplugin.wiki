@@ -61,7 +61,7 @@
 
 ## 1.3 (15 July 22014)
 
-* Use placeholders in mate XML files to avoid VCS conflicts
+* Use placeholders in meta XML files to avoid VCS conflicts
 * Improved Exception handling
 
 ## 1.2 and before
