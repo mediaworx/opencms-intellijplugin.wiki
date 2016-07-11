@@ -3,7 +3,7 @@
 The OpenCms plugin can be configured on a per project basis. That way a different plugin configuration for each
 of your OpenCms projects can be provided.
 
-To get to the OpenCms plugin configuration click on File > Settings > Project Settings > OpenCms Plugin.
+To get to the OpenCms plugin configuration click on File > Settings > Tools > OpenCms Plugin.
 
 [[/screens/1-PluginConfiguration.png]]
 
