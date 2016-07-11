@@ -1,3 +1,8 @@
+## 1.9.1 (11 July 2015, bugfix release)
+
+* Restored configurability for IntelliJ 2016.1
+* Minor bugfixes
+
 ## 1.9 (24 June 2015)
 
 * Modules can now be imported/exported to/from a different SiteRoot than "/" (as requested, see
