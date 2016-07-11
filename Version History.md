@@ -3,6 +3,9 @@
 * Restored configurability for IntelliJ 2016.1
 * Minor bugfixes
 
+Please note that the plugin's configuration dialog has been moved from „Settings > Other Settings > OpenCms Plugin“
+to „Settings > Tools > OpenCms Plugin“.
+
 ## 1.9 (24 June 2015)
 
 * Modules can now be imported/exported to/from a different SiteRoot than "/" (as requested, see
