@@ -28,7 +28,29 @@ The IDE Connector is an OpenCms module that must be installed on your local inst
 * Click on "OK"
 * Monitor the console output, wait for "... the module has been imported"
 * Click on "OK"
+* If you are using OpenCms 10.5 (or above), see below
 * Restart your servlet container
+
+### IDE Connector Configuration in OpenCms 10.5
+
+OpenCms 10.5 uses a new ServletFilter (OpenCmsUrlServletFilter) that intercepts all requests, so for the IDE Connector
+Servlet to work, an exclusion has to be configured.
+Edit your web.xml, so that the filter configuration looks like this:
+
+	<filter>
+		<filter-name>OpenCmsUrlServletFilter</filter-name>
+		<filter-class>org.opencms.main.OpenCmsUrlServletFilter</filter-class>
+		<!-- Use the init-param to prevent rewriting for URI that start with the provided prefixes
+		<init-param>
+			<param-name>additionalExcludePrefixes</param-name>
+			<param-value>/my-servlet-1|/my-servlet-2</param-value>
+		</init-param>
+		 -->
+		<init-param>
+			<param-name>additionalExcludePrefixes</param-name>
+			<param-value>/ideConnector</param-value>
+		</init-param>
+	</filter>
 
 
 ------------------------------------------------------------------------------------------------------------------------
