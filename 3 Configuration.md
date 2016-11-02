@@ -115,7 +115,7 @@ additional functionality (importing modules), so both the JSP and Servlet connec
 move functionality from the JSP to the Servlet over time and once that's finished, the JSP connector will be retired and
 removed.
 If you want to be able to import modules from IntelliJ, activate the option "Use the Plugin Connectore Service ...".
-This will only work, if you have the IDE connector module 1.9 () or above installed in your local OpenCms
+This will only work, if you have the IDE connector module 1.9 or above installed in your local OpenCms
 
 ### Service Url
 
