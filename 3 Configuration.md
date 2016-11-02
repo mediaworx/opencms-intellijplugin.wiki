@@ -120,7 +120,6 @@ installed in your local OpenCms instance.
 
 ### Service Url
 
-TO BE WRITTEN
 The URL of the Servlet acting as the IDE Connector Service in OpenCms. If you have a standard local OpenCms installation
 you can use the default
 `http://localhost:8080/opencms/ideConnector`.
