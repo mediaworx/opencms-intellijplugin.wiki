@@ -31,10 +31,11 @@ The IDE Connector is an OpenCms module that must be installed on your local inst
 * If you are using OpenCms 10.5 (or above), see below
 * Restart your servlet container
 
-### IDE Connector Configuration in OpenCms 10.5
+### Servlet Filter Configuration in OpenCms 10.5 beta
 
-OpenCms 10.5 uses a new ServletFilter (OpenCmsUrlServletFilter) that intercepts all requests, so for the IDE Connector
-Servlet to work, an exclusion has to be configured.
+OpenCms 10.5 beta uses a new ServletFilter (OpenCmsUrlServletFilter) that intercepts all requests, so the CMIS interface 
+that's integrated in OpenCms (Servlet cmisatom) and the IDE Connector don't work out of the box. To get both servlets 
+to work, exclusions have to be configured.
 Edit your web.xml, so that the filter configuration looks like this:
 
 	<filter>
@@ -48,7 +49,7 @@ Edit your web.xml, so that the filter configuration looks like this:
 		 -->
 		<init-param>
 			<param-name>additionalExcludePrefixes</param-name>
-			<param-value>/ideConnector</param-value>
+			<param-value>/cmisatom|/ideConnector</param-value>
 		</init-param>
 	</filter>
 
