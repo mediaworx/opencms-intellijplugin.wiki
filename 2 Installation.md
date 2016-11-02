@@ -31,7 +31,7 @@ The IDE Connector is an OpenCms module that must be installed on your local inst
 * If you are using OpenCms 10.5 (or above), see below
 * Restart your servlet container
 
-### Servlet Filter Configuration in OpenCms 10.5 beta
+## Servlet Filter Configuration in OpenCms 10.5 beta
 
 OpenCms 10.5 beta uses a new ServletFilter (OpenCmsUrlServletFilter) that intercepts all requests, so the CMIS interface 
 that's integrated in OpenCms (Servlet cmisatom) and the IDE Connector don't work out of the box. To get both servlets 
