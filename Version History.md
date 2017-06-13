@@ -1,4 +1,8 @@
-## 1.9.1 (11 July 2015, bugfix release)
+## 1.9.2 (13 June 2017, bugfix release)
+
+* Resolved some issues with exceptions occuring in recent versions of IntelliJ (late 2016, early 2017)
+
+## 1.9.1 (11 July 2016, bugfix release)
 
 * Restored configurability for IntelliJ 2016.1
 * Minor bugfixes
