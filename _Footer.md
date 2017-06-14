@@ -1,1 +1,1 @@
-&copy; 2014-2016 mediaworx berlin AG
+&copy; 2014-2017 mediaworx berlin AG
