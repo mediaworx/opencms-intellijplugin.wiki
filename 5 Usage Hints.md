@@ -153,7 +153,7 @@ a charm, but you should make a backup before trying this.
 
 ### Configuration
 
-Stop Tomcat (or whatever container you are using). Edit the file `[your webapp root]\WEB-INF\config\system.xml`, locate
+Stop Tomcat (or whatever container you are using). Edit the file `[your webapp root]\WEB-INF\config\opencms-system.xml`, locate
 the `passwordhandler` node, comment out scrypt related tags and add the MD5 digest-type. That's how your 
 `passwordhandler` node should look like afterwards: 
 
