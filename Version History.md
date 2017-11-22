@@ -1,3 +1,13 @@
+## 1.9.3 (22 November 2017, bugfix release)
+
+* Fixed a severe bug that was caused by a breaking change in IntelliJ (no UI allowed during file change events, see the 
+  corresponding [[IntelliJ change on GitHub|https://github.com/JetBrains/intellij-community/commit/905e2faabc568831fe6596b8a2991c96f095f255]]) 
+  and that led to IntelliJ crashing when files contained in the VFS were deleted, moved or renamed in the IntelliJ 
+  project (internal tickets MCMS-64, MCMS-66).
+* Fixed multiple exceptions that occurred after IntelliJ introduced concurrent module initialization (previously modules 
+  were initialized sequentially) because the plugin's OpenCms module initialization code was not thread safe. Now 
+  OpenCms modules are initialized only after all IntelliJ modules are initialized.
+
 ## 1.9.2 (13 June 2017, bugfix release)
 
 * Resolved some issues with exceptions occuring in recent versions of IntelliJ (late 2016, early 2017)
