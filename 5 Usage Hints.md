@@ -134,7 +134,7 @@ then rebuild and resync all your modules containing classes.
 We already have a solution for improved export point handling in mind, but there is no time frame as to when it will be
 implemented.
 
-## Boosting the performance with OpenCms 9.5
+## Boosting the performance with OpenCms 9.5 (and above)
 
 OpenCms introduced a new password encryption method (scrypt) that is deliberately slow to make it harder for brute-force 
 attacks to succeed. While security-wise this is a good thing for public servers, it cripples CMIS performance on 
