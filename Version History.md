@@ -1,3 +1,14 @@
+## 1.9.4 (12 June 2018, bugfix/optimization release)
+
+* If IntelliJ was stopped at a breakpoint during debugging and a plugin action connecting to OpenCms was executed, 
+  IntelliJ froze and could only be brought back to life by killing the process running the OpenCms container. This 
+  was changed with the 
+  [[help of Kenneth Wußmann|https://github.com/mediaworx/opencms-intellijplugin/issues/8#issuecomment-396300197]], 
+  who provided code to check if a debug session is active and paused. 
+  
+  So now instead of freezing IntelliJ displays a dialog telling the user that OpenCms plugin actions are not possible 
+  as long as a debug session is paused at a breakpoint.
+
 ## 1.9.3 (22 November 2017, bugfix release)
 
 * Fixed a severe bug that was caused by a breaking change in IntelliJ (no UI allowed during file change events, see the 
