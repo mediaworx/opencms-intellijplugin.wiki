@@ -1,3 +1,11 @@
+## 1.10 (28 November 2019, maintainance release)
+
+* Integrated patches from Marco Schuster (thanks a lot!) resolving issues with module detection and updating the 
+  Storage annotations to current IntelliJ releases
+* Updated dependencies because of security warnings on GitHub
+* Moved the OpenCms main menu to IntelliJ's Tools menu because of space restrictions in the main menu and because of 
+  problems on Macs where the OpenCms main menu was missing altogether
+
 ## 1.9.4 (12 June 2018, bugfix/optimization release)
 
 * If IntelliJ was stopped at a breakpoint during debugging and a plugin action connecting to OpenCms was executed, 

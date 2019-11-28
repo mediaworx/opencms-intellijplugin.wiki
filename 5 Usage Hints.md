@@ -23,7 +23,7 @@ helpful to get you started.
 * Sync the module with OpenCms
 	* Select the module
 	* Either right click and select "OpenCms > Sync selected Module" or select the same action from the OpenCms menu in 
-	  the main menu
+	  the Tools menu
 	
 The initial sync creates the missing local folders. Now you can start coding.
 

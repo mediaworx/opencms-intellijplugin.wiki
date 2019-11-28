@@ -1,13 +1,13 @@
-## Main Menu ################################################################
+## Tools Menu ################################################################
 
-[[/screens/3-MainMenu.png]]
+[[/screens/3-ToolsMenu.png]]
 
-All functions of the OpenCms plugin for IntelliJ can be triggered through the main menu. All menu actions can be 
-controlled by keyboard shortcuts (on Windows) by pressing Alt+O followed by the underlined character of the action you
+All functions of the OpenCms plugin for IntelliJ can be triggered through the Tools menu. All menu actions can be 
+controlled by keyboard shortcuts (on Windows) by pressing Alt+T, P followed by the underlined character of the action you
 want to execute. The keyboard shortcuts are displayed in brackets after the respective command in the list below.
-On a Mac, keyboard shortcuts are available too. You can activate to the OpenCms menu by pressing Ctrl+F2, followed by
-"O". You can open the menu by pressing Enter or the Down key. Unfortunately on a Mac the keyboard shortcut characters
-are unusable, so you have to use your arrow keys to select the action you want to execute.
+On a Mac, keyboard shortcuts are available too. You can activate to the OpenCms menu by pressing Ctrl+F2, followed by "T", 
+You can open the menu by selecting it with the arrow down key and then pressing the arrow right key. Unfortunately on a Mac 
+the keyboard shortcut characters are not usable, so you have to use your arrow keys to select the action you want to execute.
 
 ### Syncing ################################
 
@@ -84,9 +84,9 @@ check your work not only on the offline site, but also on the online site.
 
 ## Context menus ################################################################
 
-In addition to the OpenCms menu in IntelliJ's main menu, the OpenCms plugin for IntelliJ adds some context menus. 
+In addition to the OpenCms menu in IntelliJ's Tools menu, the OpenCms plugin for IntelliJ adds some context menus. 
 Each of those offers a reduced set of actions applicable to respective context. All the actions available in context 
-menus are also available in the main menu, the context menus offer an additional access to the same functionality.
+menus are also available in the Tools menu, the context menus offer an additional access to the same functionality.
 
 
 ### Project Popup Menu ################################

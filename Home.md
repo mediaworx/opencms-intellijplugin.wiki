@@ -5,7 +5,7 @@ Sites) and additional features like publishing and meta data handling have been 
 ## Features
 
 * Integration of OpenCms menus in:
-    * the main menu
+    * IntelliJ's Tools menu
     * the project popup menu
     * the editor popup menu
     * the editor tab popup menu

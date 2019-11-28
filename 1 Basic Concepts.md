@@ -230,7 +230,7 @@ Packaged module zips are stored in the module's target folders as configured in 
 ## Module import
 
 With version 1.9 of the plugin new actions to import modules in OpenCms right from IntelliJ were added. You can either
-select the modules to import from the OpenCms menu in the main menu, or you can select and right click modules in the
+select the modules to import from the OpenCms menu in the Tools menu, or you can select and right click modules in the
 project tree to trigger an import. Only packaged modules in the module target folder will be imported, so make sure you
 generate the manifest and package the module before importing (see above). If multiple modules are present in the target
 folder, only the newest one is imported (this is determined by file date, not by version number).
