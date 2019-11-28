@@ -6,8 +6,9 @@ All functions of the OpenCms plugin for IntelliJ can be triggered through the To
 controlled by keyboard shortcuts (on Windows) by pressing Alt+T, P followed by the underlined character of the action you
 want to execute. The keyboard shortcuts are displayed in brackets after the respective command in the list below.
 On a Mac, keyboard shortcuts are available too. You can activate to the OpenCms menu by pressing Ctrl+F2, followed by "T", 
-You can open the menu by selecting it with the arrow down key and then pressing the arrow right key. Unfortunately on a Mac 
-the keyboard shortcut characters are not usable, so you have to use your arrow keys to select the action you want to execute.
+then you can open the OpenCms menu by selecting it with the arrow down key and pressing the arrow right key. Unfortunately 
+on a Mac the keyboard shortcut characters are not usable, so you have to use your arrow keys to select the action you want to 
+execute.
 
 ### Syncing ################################
 
