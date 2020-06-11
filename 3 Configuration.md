@@ -100,10 +100,14 @@ By checking the option "Use the Plugin Connector" all options concerning the con
 
 ### Connector URL
 
-The URL of the JSP acting as the IDE connector in OpenCms. If you have a standard local OpenCms installation you can use
-the default `http://localhost:8080/opencms/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`. 
+The URL of the JSP acting as the IDE connector in OpenCms. If you have a standard local OpenCms 11 
+installation you can use the default 
+`http://localhost:8080/opencms/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`. 
 If you are running OpenCms in your web container's root context, then use 
 `http://localhost:8080/opencms/system/modules/com.mediaworx.opencms.ideconnector/connector.jsp`.
+If you are using the OpenCms 10.5 version of the IDE Connector, the path is a little different since the module name is
+com.mediaworx.opencms.ideconnector**105** instead of com.mediaworx.opencms.ideconnector
+`[...]/system/modules/com.mediaworx.opencms.ideconnector105/connector.jsp`
 
 The Connector JSP is the old method of communicating with OpenCms, it is now augmented and will later be replaced by
 the new Connector Service (see below).

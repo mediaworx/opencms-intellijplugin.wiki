@@ -1,3 +1,12 @@
+## 1.11 (11 June 2019, maintainance release)
+
+* Updated dependencies because of security warnings on GitHub
+* Fixed a problem that caused that the ideConnector client stopped working (caused by a breaking change in Jackson)
+* Info: Because of a breaking change in the Manifest generation in OpenCms 11 there now are two different IDE Connector 
+  versions, one for OpenCms 11 and above (com.mediaworx.opencms.ideconnector_2.1.zip), and one for OpenCms 10.5 and 
+  below (com.mediaworx.opencms.ideconnector105_2.1.zip), see 
+  "[[Installing the IDE Connector|2 Installation#installing-the-ide-connector]]".
+
 ## 1.10 (28 November 2019, maintainance release)
 
 * Integrated patches from Marco Schuster (thanks a lot!) resolving issues with module detection and updating the 

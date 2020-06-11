@@ -17,9 +17,14 @@ The OpenCms IDE Connector provides a simple JSON interface to OpenCms for IDEs l
 want to use the OpenCms plugin's extended functionality like pulling module and resource metadata, publishing
 resources and importing modules.
 
-The IDE Connector is an OpenCms module that must be installed on your local instance. Here's how it can be done:
+The IDE Connector is an OpenCms module that must be installed on your local instance. Because of a breaking change in
+OenCms 11 there are two versions of the module. Here's how it can be installed:
 
-* Download the IDE connector module [[https://github.com/mediaworx/opencms-ideconnector/raw/master/com.mediaworx.opencms.ideconnector_1.9.2.zip]] to your local hard drive
+* Download the IDE connector module 
+  [[https://github.com/mediaworx/opencms-ideconnector/raw/master/com.mediaworx.opencms.ideconnector_2.1.zip]] (for 
+  OpenCms 11 and above) or   
+  [[https://github.com/mediaworx/opencms-ideconnector/raw/ocms-10.5-compatibility/com.mediaworx.opencms.ideconnector105_2.1.zip]] (for 
+  OpenCms 10.5 and below) to your local hard drive
 * Login to OpenCms with admin rights
 * Switch to the administration view
 * Click on "Module Management"
@@ -31,11 +36,11 @@ The IDE Connector is an OpenCms module that must be installed on your local inst
 * If you are using OpenCms 10.5 (or above), see below
 * Restart your servlet container
 
-## Servlet Filter Configuration in OpenCms 10.5 beta
+## Servlet Filter Configuration in OpenCms 10.5 and above
 
-OpenCms 10.5 beta uses a new ServletFilter (OpenCmsUrlServletFilter) that intercepts all requests, so the CMIS interface 
-that's integrated in OpenCms (Servlet cmisatom) and the IDE Connector don't work out of the box. To get both servlets 
-to work, exclusions have to be configured.
+Since OpenCms 10.5 a new ServletFilter (OpenCmsUrlServletFilter) is in use that intercepts all requests, so the CMIS 
+interface that's integrated in OpenCms (Servlet cmisatom) and the IDE Connector don't work out of the box. To get both 
+servlets to work, exclusions have to be configured.
 Edit your web.xml, so that the filter configuration looks like this:
 
 	<filter>
