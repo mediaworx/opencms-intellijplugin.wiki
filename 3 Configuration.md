@@ -120,7 +120,8 @@ move functionality from the JSP to the Servlet over time and once that's finishe
 removed.
 If you want to be able to import modules from IntelliJ, activate the option "Use the Plugin Connectore Service ...".
 This will only work, if you have the IDE connector module 1.9 (`com.mediaworx.opencms.ideconnector_1.9.zip`) or above 
-installed in your local OpenCms instance. Please note that from version 2.1 on there are two distinct modules for 
+installed in your local OpenCms instance. 
+Please note that from version 2.1 on there are two distinct modules for 
 OpenCms 11 (`com.mediaworx.opencms.ideconnector_2.1.zip`) and OpenCms 10.5 and below 
 (`com.mediaworx.opencms.ideconnector105_2.1.zip`).
 
