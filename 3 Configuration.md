@@ -229,21 +229,16 @@ Options:
 
 ### exportImportSiteRoot
 
-Usually OpenCms modules are exported from and imported to the VFS root, that's done if you use the default setting "/". 
+Usually OpenCms modules are exported from and imported to the VFS root, that's done if you use the default setting `"/"`. 
 But sometimes you may want to use a different VFS path as export or import root, e.g. if you create a module
-with a site's content. If that's the case, you can configure the module's site root here, e.g. "/sites/default".
+with a site's content. If that's the case, you can configure the module's site root here, e.g. `"/sites/default"`.
 
 ### syncMode
 
 Options (case sensitive, "default" is lowercase, all other options are uppercase): 
 
 * `"default"`: Use the default sync mode provided as "Default Sync Mode" in the project settings
-* `"PUSH"`: local FS is master, VFS resources not existing locally will be deleted from the VFS, all changes made in
-resources in OpenCms are overwritten.
-* `"SYNC"`: sync files to and from the VFS based on the modification date. Changes can be made to your local files and in
-OpenCms.
-* `"PULL"`: VFS is master, local resources not existing in the VFS will be deleted from the RFS, changes made to local
-files are overwritten by the corresponding files in the VFS.
+* `"PUSH"`, `"SYNC"` or `"PULL"` (see project settings for details)
 
 ### moduleVersion
 
@@ -275,7 +270,7 @@ You can also download the default configuration file here:
 For older IntelliJ versions the OpenCms module settings can still be done directly in IntelliJ's module configuration 
 dialog. Unfortunately this convenient way is no longer available in newer versions of IntelliJ. Now you have to use a 
 configuration file to achieve the same thing (see above). The old method may be removed in future versions of the 
-OpenCms Plugin.
+OpenCms Plugin, but for the moment it should still work in older IntellJ versions (before 2020).
 
 Original Documentation for the old method below.
 
