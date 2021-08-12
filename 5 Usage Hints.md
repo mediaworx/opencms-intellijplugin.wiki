@@ -16,10 +16,7 @@ helpful to get you started.
 	* Select the module type you would like to use (e.g. Java Module, Maven module)
 	* Provide a module name matching the last part of the module package name used in OpenCms
 	* Select module details, Click on Finish
-	* Right click on the newly created module in the Project tree, select "Open Module Settings"
-	* Click on the tab "OpenCms Module"
-	* Check the option "Is OpenCms Module"
-	* Click "Ok"
+	* Create an OpenOpenCms module configuration file (see [[Configuration|3 Configuration#opencms-module-settings-modern-version-using-configuration-files]])
 * Sync the module with OpenCms
 	* Select the module
 	* Either right click and select "OpenCms > Sync selected Module" or select the same action from the OpenCms menu in 
@@ -138,7 +135,7 @@ implemented.
 
 If you have been using the OpenCms Plugin for IntelliJ for a while now, your existing projects were probably set up 
 using the old IntellJ module based configuration dialogs. Since these are no longer supported, a new method using JSON
-configuration files for the OpenCms module configuration has been introduced (see [[Configuration|3 Configuration]]).
+configuration files for the OpenCms module configuration has been introduced (see [[Configuration|3 Configuration#opencms-module-settings-modern-version-using-configuration-files]]).
 
 If you want to migrate your old module settings to the new configuration files you can do so by looking at the IntelliJ 
 module's iml file. You'll find these either in your module's root folder or in whatever location you defined for storing
