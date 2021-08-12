@@ -266,7 +266,7 @@ the following JSON content:
     }
 
 You can also download the default configuration file here: 
-[[https://github.com/mediaworx/opencms-intellijplugin.wiki/raw/master/samples/opencms-module-config.json]]
+[[/samples/opencms-module-config.json]]
 
 ## OpenCms Module Settings (older IntelliJ versions only) ##############################################################
 
