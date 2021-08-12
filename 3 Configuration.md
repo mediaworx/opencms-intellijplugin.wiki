@@ -124,8 +124,8 @@ This will only work, if you have the IDE connector module 1.9 (`com.mediaworx.op
 installed in your local OpenCms instance. 
 
 Please note that from version 2.1 on there are two distinct modules for 
-OpenCms 11 (`com.mediaworx.opencms.ideconnector_2.1.zip`) and OpenCms 10.5 and below 
-(`com.mediaworx.opencms.ideconnector105_2.1.zip`).
+OpenCms 11 (`com.mediaworx.opencms.ideconnector_2.2.zip`) and OpenCms 10.5 and below 
+(`com.mediaworx.opencms.ideconnector105_2.2.zip`).
 
 ### Service Url
 
@@ -170,8 +170,112 @@ If this option is checked, UUIDs are replaced by placeholders in meta data files
 some trouble (OpenCms couldn't find referenced resources, because UUIDs were changed), so we deprecated that option and
 recommend not to activate it. The option will be removed in a future release of the plugin.
 
+## OpenCms Module Settings (modern version using configuration files) ##################################################
 
-## Module Settings ################################################################
+In older IntelliJ versions (before 2020) it was possible to configure the OpenCms module settings directly in IntelliJ's
+module configuration dialog. Unfortunately this convenient way is no longer available in newer versions of IntelliJ. Now 
+you have to use a configuration file to achieve the same thing. If you configured your OpenCms modules the old way,
+the configuration is still read, but can't be changed. As soon as the configuration file exists, the old configuration
+is ignored. 
+
+Since using module based plugin components is discouraged by JetBrains, this change is presumably final. 
+
+Some tips on how to convert your existing settings to the new configuration file format can be found on 
+[[Usage Hints|5 Usage Hints#migrating-to-the-file-based-module-configuration]]..
+
+To configure your OpenCms modules, create a file named `opencms-module-config.json` in the module root of each IntelliJ
+module that represents an OpenCms module. 
+
+[[/screens/2-ModuleConfiguration-file.png]]
+
+The files should use UTF-8 character encoding. Since the settings may be different for each developer working on the 
+project, the filename `opencms-module-config.json` should be excluded from version control (e.g. added to Git's ignore 
+list).
+
+Each json file must contain a JSON object with specific options, e.g.
+
+    {
+        "openCmsModuleName": "default",
+        "localVfsRoot": "default",
+        "exportImportSiteRoot": "/",
+        "syncMode": "SYNC",
+        "moduleVersion": ""
+    }
+
+For each OpenCms module the options below have to be configured (IntelliJ modules not used as OpenCms modules must 
+not be configured at all). Changes to the file (e.g. changing a module's `syncMode`) are reflected right away, the 
+OpenCms module configuration is reloaded after saving the file, though this may take a few seconds, since the reloading
+is done asynchronously.
+
+### openCmsModuleName
+
+Options: 
+
+* `"default"`: Automatically generate the module package name according to the naming scheme provided in the project 
+  settings
+* if you want to provide a differing module package name, use anything but "default". That may be 
+  used if your module naming scheme doesn't match the name of the OpenCms module, e.g. 
+  `"com.mycompany.another.name"`
+
+### localVfsRoot
+
+Options:
+
+* `"default"`: Use the default path provided as "Default Local VFS Root" in the project settings
+* If you want to use a different path than the standard path for this module, it can be configured here, e.g. 
+  `"src/main/different-vfs-path"`
+
+### exportImportSiteRoot
+
+Usually OpenCms modules are exported from and imported to the VFS root, that's done if you use the default setting "/". 
+But sometimes you may want to use a different VFS path as export or import root, e.g. if you create a module
+with a site's content. If that's the case, you can configure the module's site root here, e.g. "/sites/default".
+
+### syncMode
+
+Options (case sensitive, "default" is lowercase, all other options are uppercase): 
+
+* `"default"`: Use the default sync mode provided as "Default Sync Mode" in the project settings
+* `"PUSH"`: local FS is master, VFS resources not existing locally will be deleted from the VFS, all changes made in to
+Resources in OpenCms are overwritten.
+* `"SYNC"`: sync files to and from the VFS based on the modification date. Changes can be made to your local files and in
+OpenCms.
+* `"PULL"`: VFS is master, local resources not existing in the VFS will be deleted from the RFS, changes made to local
+files are overwritten by the corresponding files in the VFS.
+
+### moduleVersion
+
+The module version numbers are automatically increased by OpenCms whenever a module is edited and saved. Usually your
+local module version numbers are not representing real version numbers. By setting the option `"moduleVersion"` you can 
+provide a version number that is to be set in the module manifest. You can provide any String here. We actually use this
+field to set the Maven variable `${moduleversion}` in our manifests, the real version numbers are then provided by a 
+Maven pom and integrated during a Maven build process.
+
+### Default OpenCms Module Configuration File
+
+If you want to have default behaviour for all modules, just add a file named 
+`opencms-module-config.json` using UTF-8 encoding in all of your IntelliJ modules representing OpenCms modules and use 
+the following JSON content:
+
+    {
+        "openCmsModuleName": "default",
+        "localVfsRoot": "default",
+        "exportImportSiteRoot": "/",
+        "syncMode": "default",
+        "moduleVersion": ""
+    }
+
+You can also download the default configuration file here: 
+[[https://github.com/mediaworx/opencms-intellijplugin.wiki/raw/master/samples/opencms-module-config.json]]
+
+## OpenCms Module Settings (older IntelliJ versions only) ##############################################################
+
+For older IntelliJ versions the OpenCms module settings can still be done directly in IntelliJ's module configuration 
+dialog. Unfortunately this convenient way is no longer available in newer versions of IntelliJ. Now you have to use a 
+configuration file to achieve the same thing (see above). The old method may be removed in future versions of the 
+OpenCms Plugin.
+
+Original Documentation for the old method below.
 
 Each IntelliJ module can be marked to represent an OpenCms module. To get to the module settings choose
 File > Project Structure > Project Settings > Modules, select a module and click on the "OpenCms Module" tab.

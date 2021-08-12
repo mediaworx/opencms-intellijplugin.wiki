@@ -134,6 +134,68 @@ then rebuild and resync all your modules containing classes.
 We already have a solution for improved export point handling in mind, but there is no time frame as to when it will be
 implemented.
 
+## Migrating to the file based module configuration ##
+
+If you have been using the OpenCms Plugin for IntelliJ for a while now, your existing projects were probably set up 
+using the old IntellJ module based configuration dialogs. Since these are no longer supported, a new method using JSON
+configuration files for the OpenCms module configuration has been introduced (see [[Configuration|3 Configuration]]).
+
+If you want to migrate your old module settings to the new configuration files you can do so by looking at the IntelliJ 
+module's iml file. You'll find these either in your module's root folder or in whatever location you defined for storing
+the module file. So if you have a module called "base", then locate the file `base.iml` and open it in the text editor 
+of your choice. If an OpenCms modue configuration is present, you'll find a component named 
+"OpenCmsModuleConfigurationData" in the file (usually quite at the bottom). Here you can see what
+settings you previously used.
+
+	<component name="OpenCmsModuleConfigurationData">
+		<option name="exportImportSiteRoot" value="/sites/mysite" />
+		<option name="localVfsRoot" value="/my/unusual/vfsroot" />
+		<option name="useProjectDefaultVfsRootEnabled" value="false" />
+		<option name="moduleName" value="my.special.module.name" />
+		<option name="useProjectDefaultModuleNameEnabled" value="false" />
+		<option name="moduleVersion" value="1.23" />
+		<option name="openCmsModuleEnabled" value="true" />
+		<option name="syncMode" value="SYNC" />
+		<option name="useProjectDefaultSyncModeEnabled" value="false" />
+	</component>
+
+Just copy all settings that are different from the default configuration to your module's new OpenCms module 
+configuration file `opencms-module-config.json`. The above configuration would look like that:
+
+    {
+        "openCmsModuleName": "my.special.module.name",
+        "localVfsRoot": "/my/unusual/vfsroot",
+        "exportImportSiteRoot": "/sites/mysite",
+        "syncMode": "SYNC",
+        "moduleVersion": "1.23"
+    }
+
+If the "...Enabled" options are missing or set to `"true"` then the corresponding option in your new
+configuration file can be set to `"default"`. 
+If you never changed any setting at all, the iml component should look like this:
+
+	<component name="OpenCmsModuleConfigurationData">
+		<option name="exportImportSiteRoot" value="/" />
+		<option name="localVfsRoot" value="" />
+		<option name="moduleName" value="" />
+		<option name="moduleVersion" value="" />
+		<option name="openCmsModuleEnabled" value="true" />
+	</component>
+
+This could be configured using the default OpenCms module configuration:
+
+    {
+        "openCmsModuleName": "default",
+        "localVfsRoot": "default",
+        "exportImportSiteRoot": "/",
+        "syncMode": "default",
+        "moduleVersion": ""
+    }
+
+You can download the default configuration file here: 
+[[https://github.com/mediaworx/opencms-intellijplugin.wiki/raw/master/samples/opencms-module-config.json]]
+
+
 ## Boosting the performance with OpenCms 9.5 (and above)
 
 OpenCms introduced a new password encryption method (scrypt) that is deliberately slow to make it harder for brute-force 
