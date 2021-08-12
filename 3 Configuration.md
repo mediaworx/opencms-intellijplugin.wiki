@@ -55,8 +55,8 @@ may provide a local VFS root that differs from the default.
 
 The OpenCms plugin for IntelliJ offers three different Sync Modes:
 
-* PUSH - local FS is master, VFS resources not existing locally will be deleted from the VFS, all changes made in to
-Resources in OpenCms are overwritten.
+* PUSH - local FS is master, VFS resources not existing locally will be deleted from the VFS, all changes made in
+resources in OpenCms are overwritten.
 * SYNC - sync files to and from the VFS based on the modification date. Changes can be made to your local files and in
 OpenCms.
 * PULL - VFS is master, local resources not existing in the VFS will be deleted from the RFS, changes made to local
@@ -236,8 +236,8 @@ with a site's content. If that's the case, you can configure the module's site r
 Options (case sensitive, "default" is lowercase, all other options are uppercase): 
 
 * `"default"`: Use the default sync mode provided as "Default Sync Mode" in the project settings
-* `"PUSH"`: local FS is master, VFS resources not existing locally will be deleted from the VFS, all changes made in to
-Resources in OpenCms are overwritten.
+* `"PUSH"`: local FS is master, VFS resources not existing locally will be deleted from the VFS, all changes made in
+resources in OpenCms are overwritten.
 * `"SYNC"`: sync files to and from the VFS based on the modification date. Changes can be made to your local files and in
 OpenCms.
 * `"PULL"`: VFS is master, local resources not existing in the VFS will be deleted from the RFS, changes made to local
