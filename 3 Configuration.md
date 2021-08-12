@@ -202,10 +202,12 @@ Each json file must contain a JSON object with specific options, e.g.
         "moduleVersion": ""
     }
 
-For each OpenCms module the options below have to be configured (IntelliJ modules not used as OpenCms modules must 
-not be configured at all). Changes to the file (e.g. changing a module's `syncMode`) are reflected right away, the 
-OpenCms module configuration is reloaded after saving the file, though this may take a few seconds, since the reloading
-is done asynchronously.
+For each OpenCms module those options have to be configured in a separate file, see below for further details on the 
+options. IntelliJ modules not used as OpenCms modules don't need a configuration file at all. 
+
+Changes to the configuration files (e.g. changing a module's `syncMode`) are reflected right away, the OpenCms module 
+configuration is reloaded after saving any of the files. This may take a few seconds though, since the reloading is 
+done asynchronously.
 
 ### openCmsModuleName
 
