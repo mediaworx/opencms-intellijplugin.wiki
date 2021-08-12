@@ -181,7 +181,7 @@ is ignored.
 Since using module based plugin components is discouraged by JetBrains, this change is presumably final. 
 
 Some tips on how to convert your existing settings to the new configuration file format can be found on 
-[[Usage Hints|5 Usage Hints#migrating-to-the-file-based-module-configuration]]..
+[[Usage Hints|5 Usage Hints#migrating-to-the-file-based-module-configuration]].
 
 To configure your OpenCms modules, create a file named `opencms-module-config.json` in the module root of each IntelliJ
 module that represents an OpenCms module. 
