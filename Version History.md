@@ -1,8 +1,9 @@
 ## 1.12 (12 August 2021, maintainance release)
 
-* Updated dependencies because of security warnings on GitHub
 * Introduced a new way to configure OpenCms modules using a json file since the old module configuration dialogs are no
-  longer supported by IntelliJ
+  longer supported by IntelliJ (see [[Configuration|3 Configuration#opencms-module-settings-modern-version-using-configuration-files]])
+* Minor bug fixes and improved error handling
+* Updated dependencies because of security warnings on GitHub
 * The OpenCms IDE Connector module now uses updated dependencies as well. There are still two versions of the IDE 
   Connector, one for OpenCms 11 and above (com.mediaworx.opencms.ideconnector_2.2.zip), and one for OpenCms 10.5 and 
   below (com.mediaworx.opencms.ideconnector105_2.2.zip)
