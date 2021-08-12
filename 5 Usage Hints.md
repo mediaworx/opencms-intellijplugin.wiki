@@ -135,7 +135,8 @@ implemented.
 
 If you have been using the OpenCms Plugin for IntelliJ for a while now, your existing projects were probably set up 
 using the old IntellJ module based configuration dialogs. Since these are no longer supported, a new method using JSON
-configuration files for the OpenCms module configuration has been introduced (see [[Configuration|3 Configuration#opencms-module-settings-modern-version-using-configuration-files]]).
+configuration files for the OpenCms module configuration has been introduced with version 1.12 of the plugin 
+(see [[Configuration|3 Configuration#opencms-module-settings-modern-version-using-configuration-files]]).
 
 If you want to migrate your old module settings to the new configuration files you can do so by looking at the IntelliJ 
 module's iml file. You'll find these either in your module's root folder or in whatever location you defined for storing
