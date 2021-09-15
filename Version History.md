@@ -1,7 +1,8 @@
 ## 1.12.1 (15 September 2021, maintainance release)
 
 * Fixed a compatibility warning that was caused by including dependencies in the plugin configuration.
-  No functional change.
+  No functional change. Cleanup of the build settings, now the plugin's size is back to normal (6.5 MB vs. 269 MB with 
+  version 1.12) 
 
 ## 1.12 (12 August 2021, maintainance release)
 
