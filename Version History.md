@@ -1,3 +1,8 @@
+## 1.12.1 (15 September 2021, maintainance release)
+
+* Fixed a compatibility warning that was caused by including dependencies in the plugin configuration.
+  No functional change.
+
 ## 1.12 (12 August 2021, maintainance release)
 
 * Introduced a new way to configure OpenCms modules using a json file since the old module configuration dialogs are no
