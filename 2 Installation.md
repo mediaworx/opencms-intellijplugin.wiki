@@ -21,9 +21,9 @@ The IDE Connector is an OpenCms module that must be installed on your local inst
 OenCms 11 there are two versions of the module. Here's how it can be installed:
 
 * Download the IDE connector module 
-  [[https://github.com/mediaworx/opencms-ideconnector/raw/master/com.mediaworx.opencms.ideconnector_2.2.zip]] (for 
+  [[https://github.com/mediaworx/opencms-ideconnector/raw/master/com.mediaworx.opencms.ideconnector_2.2.1.zip]] (for 
   OpenCms 11 and above) or   
-  [[https://github.com/mediaworx/opencms-ideconnector/raw/ocms-10.5-compatibility/com.mediaworx.opencms.ideconnector105_2.2.zip]] (for 
+  [[https://github.com/mediaworx/opencms-ideconnector/raw/ocms-10.5-compatibility/com.mediaworx.opencms.ideconnector105_2.2.1.zip]] (for 
   OpenCms 10.5 and below) to your local hard drive
 * Login to OpenCms with admin rights
 * Switch to the administration view

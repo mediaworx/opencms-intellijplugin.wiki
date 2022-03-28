@@ -1,3 +1,7 @@
+## 1.12.2 (28 March 2022, maintainance release)
+
+* Fixed security warnings by bumping up dependencies using GitHub's PullRequests
+
 ## 1.12.1 (15 September 2021, maintainance release)
 
 * Fixed a compatibility warning that was caused by including dependencies in the plugin configuration (IntelliJ's
