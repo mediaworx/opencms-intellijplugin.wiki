@@ -1,3 +1,7 @@
+## 1.12.3 (07 July 2022, maintainance release)
+
+* Hotfix: Restored compatibility with IntelliJ 2022.1.3 by lazy initialization of the ToolWindow 
+
 ## 1.12.2 (28 March 2022, maintainance release)
 
 * Fixed security warnings by bumping up dependencies using GitHub's PullRequests
