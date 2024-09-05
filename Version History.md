@@ -1,3 +1,15 @@
+
+## 1.14 (5 September 2024, maintainance release)
+
+* Restore compatibility with newer IntelliJ versions
+* Integrates parts of the [[Pull Request #13|https://github.com/mediaworx/opencms-intellijplugin/pull/13]] 
+  (thanks to Marco Schuschnig) 
+* Resolves [[Issue #12|https://github.com/mediaworx/opencms-intellijplugin/issues/12]]
+
+## 1.13 (8 May 2024, not public)
+
+* Restore IntelliJ compatibility, abandoned work in progress
+
 ## 1.12.3 (07 July 2022, maintainance release)
 
 * Hotfix: Restored compatibility with IntelliJ 2022.1.3 by lazy initialization of the ToolWindow 
