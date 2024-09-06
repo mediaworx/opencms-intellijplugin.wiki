@@ -1,5 +1,11 @@
+## 1.15 (6 September 2024, maintenance release)
 
-## 1.14 (5 September 2024, maintainance release)
+* Dependency bumps (all dependencies were lifted to the newest versions or the versions used by OpenCms 17) 
+* Module configuration in JSON files (opencms-module-config.json) only, the old IntelliJ module configuration is no 
+  longer supported by IntelliJ and had to be removed
+* Resolved some deprecation issues (work in progress)
+
+## 1.14 (5 September 2024, maintenance release)
 
 * Restore compatibility with newer IntelliJ versions
 * Integrates parts of the [[Pull Request #13|https://github.com/mediaworx/opencms-intellijplugin/pull/13]] 
@@ -10,22 +16,22 @@
 
 * Restore IntelliJ compatibility, abandoned work in progress
 
-## 1.12.3 (07 July 2022, maintainance release)
+## 1.12.3 (07 July 2022, maintenance release)
 
 * Hotfix: Restored compatibility with IntelliJ 2022.1.3 by lazy initialization of the ToolWindow 
 
-## 1.12.2 (28 March 2022, maintainance release)
+## 1.12.2 (28 March 2022, maintenance release)
 
 * Fixed security warnings by bumping up dependencies using GitHub's PullRequests
 
-## 1.12.1 (15 September 2021, maintainance release)
+## 1.12.1 (15 September 2021, maintenance release)
 
 * Fixed a compatibility warning that was caused by including dependencies in the plugin configuration (IntelliJ's
   uiDesigner classes were accidentally included)
 * Cleanup of the build settings, now the plugin's size is back to normal (6.5 MB vs. 269 MB with version 1.12)
 * No functional change
 
-## 1.12 (12 August 2021, maintainance release)
+## 1.12 (12 August 2021, maintenance release)
 
 * Introduced a new way to configure OpenCms modules using a json file since the old module configuration dialogs are no
   longer supported by IntelliJ (see [[Configuration|3 Configuration#opencms-module-settings-modern-version-using-configuration-files]])
@@ -35,7 +41,7 @@
   Connector, one for OpenCms 11 and above (com.mediaworx.opencms.ideconnector_2.2.zip), and one for OpenCms 10.5 and 
   below (com.mediaworx.opencms.ideconnector105_2.2.zip)
 
-## 1.11 (11 June 2019, maintainance release)
+## 1.11 (11 June 2019, maintenance release)
 
 * Updated dependencies because of security warnings on GitHub
 * Fixed a problem that caused that the ideConnector client stopped working (caused by a breaking change in Jackson)
@@ -44,7 +50,7 @@
   below (com.mediaworx.opencms.ideconnector105_2.1.zip), see 
   "[[Installing the IDE Connector|2 Installation#installing-the-ide-connector]]".
 
-## 1.10 (28 November 2019, maintainance release)
+## 1.10 (28 November 2019, maintenance release)
 
 * Integrated patches from Marco Schuster (thanks a lot!) resolving issues with module detection and updating the 
   Storage annotations to current IntelliJ releases
